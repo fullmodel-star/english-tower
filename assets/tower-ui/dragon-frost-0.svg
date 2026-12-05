@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">神秘龍蛋</title>
+  <defs><linearGradient id="metal" x1="0%" y1="0%" x2="80%" y2="100%"><stop stop-color="#c4f5ff"/><stop offset=".45" stop-color="#528fb8"/><stop offset="1" stop-color="#293e60"/></linearGradient><linearGradient id="trim" x1="0%" y1="0%" x2="80%" y2="100%"><stop stop-color="#d3fff9"/><stop offset=".45" stop-color="#c4f5ff"/><stop offset="1" stop-color="#528fb8"/></linearGradient></defs>
+  <ellipse cx="128" cy="223" rx="75" ry="10" fill="#100e20" opacity=".56"/><g stroke="#18162b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M52 163q0-46 30-92 23-37 46-37t46 37q30 46 30 92 0 53-76 53t-76-53Z" fill="url(#metal)" /><path d="m69 156 22-21 19 14 18-28 22 15 19-24 18 6-18 12-15 25-23-12-17 25-23-18Z" fill="#293e60" /><path d="M80 105q18-41 44-55-24 34-30 60Z" fill="#c4f5ff" /><path d="M133 163l9.38 14-9.38 14-9.38-14Z" fill="#d3fff9" stroke="none"/>
+    </g>
+</svg>

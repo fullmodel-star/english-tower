@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">狙擊手・初始</title>
+  <defs><linearGradient id="metal" x1="0%" y1="0%" x2="80%" y2="100%"><stop stop-color="#d1e2b1"/><stop offset=".45" stop-color="#637f6c"/><stop offset="1" stop-color="#273e49"/></linearGradient><linearGradient id="trim" x1="0%" y1="0%" x2="80%" y2="100%"><stop stop-color="#ffeab0"/><stop offset=".45" stop-color="#d1e2b1"/><stop offset="1" stop-color="#637f6c"/></linearGradient></defs>
+  <ellipse cx="128" cy="223" rx="94" ry="10" fill="#100e20" opacity=".56"/><g stroke="#18162b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M109 82q-32 5-44 35l-46 76 65-4 26-25 29 21 38-64Z" fill="#273e49" /><path d="m104 142 35 3-9 34-32 39-35 2-7-10 15-12 13-28Zm33 7 30-14 18 50 21 13 15 13-7 11-41-4-35-36Z" fill="url(#metal)" /><path d="m97 81 36-10 42 29 8 44-45 28-35-14-20-24Z" fill="url(#metal)" /><path d="M83 83q-2-26 22-43l28-7 26 21 9 27-29 26-40-5Z" fill="url(#metal)" /><path d="m99 73 29-12 39 8-8 21-20 10-27-2Z" fill="#273e49" /><path d="m111 77 43-5-8 9-26 6Z" fill="#ffeab0" stroke="none"/><path d="m93 96-22 20-1 20 22 15 25-12 12-26Zm67-3 26 9 23 21-7 18-32-5-20-19Z" fill="url(#metal)" /><path d="m43 157 43-21 27 1 20-17 97-21 7 11-84 28-18 21-28 4 5-17-43 28Z" fill="url(#trim)" /><path d="m84 148 59-20 83-24" fill="none" stroke="#d1e2b1" stroke-width="3"/>
+    </g>
+</svg>

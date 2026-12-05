@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">王座之間・系統原初支配者</title>
+  <defs>
+    <linearGradient id="armor" x1="0%" y1="0%" x2="85%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#bf88be"/><stop offset=".46" stop-color="#71476f"/><stop offset="1" stop-color="#28233f"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="8%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fff4c4"/><stop offset=".57" stop-color="#edb775"/><stop offset="1" stop-color="#9c5b57"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#cf6ea4" stop-opacity=".4"/><stop offset="1" stop-color="#cf6ea4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="128" cy="125" r="108" fill="url(#light)"/>
+  <circle cx="128" cy="121" r="100" fill="none" stroke="#e2a078" stroke-width="2" stroke-dasharray="23 9 3 9" opacity=".54"/>
+  <path d="m68 215-8-133 23 19 4-55 41-23 41 23 4 55 23-19-8 133 31 14H37Z" fill="#302440" stroke="#95678a" stroke-width="3" stroke-linejoin="round"/>
+  <g stroke="#1a172d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M102 111 72 78 17 58l11 38-16-5 16 35 30 14-34 3 30 30 38-13-20 37 31-15 24-40Z" fill="url(#armor)"/>
+    <path d="m154 111 30-33 55-20-11 38 16-5-16 35-30 14 34 3-30 30-38-13 20 37-31-15-24-40Z" fill="url(#armor)"/>
+    <path d="m28 80 44 17 24 27-35-18Zm200 0-44 17-24 27 35-18Z" fill="#d492ad" stroke-width="3"/>
+    <path d="m50 143 22-6 24 9-37 16Zm156 0-22-6-24 9 37 16Z" fill="#9f638f" stroke-width="3"/>
+    <path d="m100 89 28-32 28 32 16 36-16 49-28 35-28-35-16-49Z" fill="url(#armor)"/>
+    <path d="m128 80 20 26 9 25-13 39-16 22-16-22-13-39 9-25Z" fill="#482b53" stroke="#bc7da2" stroke-width="3"/>
+    <path d="M99 130q29-28 58 0-29 28-58 0Z" fill="url(#gold)" stroke-width="3"/>
+    <path d="m128 116 6 14-6 14-6-14Z" fill="#25172c" stroke="none"/>
+    <path d="m92 58-9-29 24 14 6-18 15 15 15-15 6 18 24-14-9 29-36 19Z" fill="url(#gold)"/>
+    <path d="m136 30-9 12 8 6-11 14 5 10" fill="none" stroke="#683b50" stroke-width="3"/>
+    <path d="m102 20-9-7-5 7 11 10Zm52 0 9-7 5 7-11 10Z" fill="#f3bf83" stroke-width="3"/>
+  </g>
+  <path d="m100 161 28 31 28-31m-83 57h110m-93 10h76" fill="none" stroke="#cb9a9a" stroke-width="2.5" stroke-linecap="round" opacity=".65"/>
+  <path d="m47 44 5 9-5 9-5-9Zm162 0 5 9-5 9-5-9Zm-81 168 5 8-5 8-5-8Z" fill="#f5ca91"/>
+</svg>

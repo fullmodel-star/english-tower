@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">鏈鋸傀儡</title>
+  <defs>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="82%" y2="100%">
+      <stop offset="0" stop-color="#bde5df"/><stop offset=".38" stop-color="#638f92"/><stop offset="1" stop-color="#304450"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop offset="0" stop-color="#467798" stop-opacity=".24"/><stop offset="1" stop-color="#467798" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="128" cy="128" r="124" fill="url(#aura)"/>
+  <ellipse cx="128" cy="214" rx="88" ry="10" fill="#100e20" opacity=".56"/><g transform="translate(204 71) scale(0.67)"><path d="M-22-7l10-14h24L22-7v14L12 21h-24L-22 7Zm22-4-10 11 10 11 10-11Z" fill="#c9eae5" stroke="#18162b" stroke-width="2.2" fill-rule="evenodd"/></g><g stroke="#18162b" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M16 123 34 95 84 85l16 18-3 34-26 9-8 36-30 5 7-38Z" fill="#638f92" /><path d="M128 60l4.0200000000000005 6-4.0200000000000005 6-4.0200000000000005-6Z" fill="#a3fff1" stroke="none"/>
+  </g>
+  <g transform="translate(3 4) scale(.98)"><g stroke-linejoin="round" stroke-linecap="round"><path d="M24 62 l2.56 4 -2.56 4 -2.56 -4Z" fill="#a3fff1" stroke="none" stroke-width="2.5"/><path d="M232 183 l3.2 5 -3.2 5 -3.2 -5Z" fill="#a3fff1" stroke="none" stroke-width="2.5"/><g id="body"><path d="M16 199 27 133 54 92 86 99 91 63 128 42 165 62 169 99 201 92 227 132 240 199 205 218 178 192 157 207 128 231 99 207 78 192 50 218Z" fill="#242844" stroke="#18162b" stroke-width="4.2"/><path d="M16 199 27 133 54 92 86 99 91 63 128 42 165 62 169 99 201 92 227 132 240 199 205 218 178 192 157 207 128 231 99 207 78 192 50 218Z" fill="none" stroke="#a0d7ef" stroke-width="2.7"/><path d="M24 192 34 137 54 104 77 111 84 150 60 158 56 191 45 207Z M232 192 222 137 202 104 179 111 172 150 196 158 200 191 211 207Z M99 69 128 52 158 69 160 107 128 127 96 107Z M84 126 113 126 129 139 144 126 172 126 174 175 151 201 129 218 103 201 82 175Z" fill="url(#metal)" stroke="#18162b" stroke-width="4.2"/><g id="eyes"><path d="M101 91 122 95 112 102Z M155 91 134 95 144 102Z M128 147 146 164 128 190 110 164Z" fill="#a3fff1" stroke="none" stroke-width="2.5"/></g></g></g></g>
+</svg>

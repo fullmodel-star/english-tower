@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">刺客・初始</title>
+  <defs>
+    <linearGradient id="cloth" x1="0%" y1="0%" x2="85%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#a28bd5"/><stop offset=".47" stop-color="#624c91"/><stop offset="1" stop-color="#272044"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0%" y1="0%" x2="8%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f0edf9"/><stop offset=".55" stop-color="#a4a3d1"/><stop offset="1" stop-color="#5e568c"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="129" cy="220" rx="98" ry="12" fill="#0e0d1c" opacity=".55"/>
+  <g stroke="#19152d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M102 86Q76 81 54 105L20 140l48-13-17 24q33-5 58-37Z" fill="#393059"/>
+    <path d="m91 148-22 14-26 37-20 8 4 10 35-3 45-39 24-6Z" fill="url(#cloth)"/>
+    <path d="m119 153 32-14 35 12 5 24-30 25 31 5 7 13-64 1-13-18 27-28-35 6Z" fill="url(#cloth)"/>
+    <path d="m87 104 29-22 37 7 30 30-22 30-43 20-35-14 7-22-22 18-17-8Z" fill="url(#cloth)"/>
+    <path d="m67 133 15 15-13 15-17-8-6-9Z" fill="#302745"/>
+    <path d="m158 97 23 11 23 25-10 19-29-14-14-18Z" fill="#75609f"/>
+    <path d="m201 128 14 11-12 17-14-3-2-11Z" fill="#352a51"/>
+    <path d="m201 138 21-22 7-31 9 26-6 24-19 15Z" fill="url(#steel)"/>
+    <path d="m51 149-14 11-24 36 29-16 19-23Z" fill="url(#steel)"/>
+    <path d="M97 88q1-30 31-48l32 11 28 33-23 27-31 7-27-15Z" fill="url(#cloth)"/>
+    <path d="m111 85 24-17 35 9 7 9-18 18-25 5Z" fill="#15172a"/>
+    <path d="m98 104 22 9 33-4-23 25-24-7-16-14Z" fill="#8471b5"/>
+    <path d="m93 146 31 8 42-17-6 14-36 17-37-10Z" fill="#43345e"/>
+    <path d="m119 154 8-3 7 5-9 7Z" fill="#e4af70" stroke-width="2"/>
+  </g>
+  <path d="m121 86 18-2 1 6-13 4Zm25-2 18-3-4 9-13 2Z" fill="#9ef2d5"/>
+  <path d="m109 72 20-22 25 8m-70 48-28 16m60 4 16-3m15 84 28 2" fill="none" stroke="#d2b8fc" stroke-width="2.5" stroke-linecap="round" opacity=".66"/>
+</svg>

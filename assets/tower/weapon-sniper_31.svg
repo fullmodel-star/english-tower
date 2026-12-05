@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">巴雷特・審判重狙</title>
+  <defs>
+    <linearGradient id="bronze" x1="0%" y1="0%" x2="15%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fff0bb"/><stop offset=".4" stop-color="#ddae61"/><stop offset="1" stop-color="#74452f"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0%" y1="0%" x2="15%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#77718d"/><stop offset="1" stop-color="#302840"/>
+    </linearGradient>
+  </defs>
+  <circle cx="128" cy="128" r="101" fill="#46304a" opacity=".18"/>
+  <path d="M29 158a104 104 0 0 1 117-133m56 31a104 104 0 0 1-113 168" fill="none" stroke="#bc9362" stroke-width="2" stroke-dasharray="18 7 3 7" opacity=".6"/>
+  <g transform="rotate(-18 128 128)" stroke="#1d182b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="m153 142 19-1 10 39-13 2-11-25-9 33-13-1Z" fill="url(#bronze)"/>
+    <path d="M10 117h43l29-17 76 5 23 11h44v24h-45l-26 9-49-2-17 9-8 17-17-1 5-27-50 12-8-6Z" fill="url(#body)"/>
+    <path d="m14 117 39 1 29-17 3 25-29 18-39 12-5-7Zm10 12 2 12 30-9 15-11-18 5Z" fill="url(#bronze)" fill-rule="evenodd"/>
+    <path d="m83 103 51 1 26 5 15 12-13 18-35 7-43-6 5-15Z" fill="url(#bronze)"/>
+    <path d="m105 114 29 1 19 8-20 11-30 1-9-9Z" fill="#2b1d38"/>
+    <path d="m176 117 18 2 0 17-22 4 8-13Zm45-4 24-3 8 9v17l-8 9-25-3Z" fill="url(#bronze)"/>
+    <path d="m98 90 0 13m41-13 0 13" fill="none" stroke="#c19464" stroke-width="7"/>
+    <path d="m77 81 14-10h51l18-7 13 8v20l-13 9-18-8H92Z" fill="url(#bronze)"/>
+    <path d="m157 73 9 3v13l-9 4-6-7Z" fill="#8ceee3"/>
+  </g>
+  <path d="m112 127 14-17 18 7-11 16Z" fill="#a2f3e4" transform="rotate(-18 128 128)"/>
+  <path d="m47 65 5 10-5 10-5-10Zm160 95 4 8-4 8-4-8Z" fill="#f4cc81"/>
+</svg>
