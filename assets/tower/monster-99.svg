@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">天空鯨</title>
+  <defs>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="82%" y2="100%">
+      <stop offset="0" stop-color="#d4f1c5"/><stop offset=".38" stop-color="#779b82"/><stop offset="1" stop-color="#314d55"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop offset="0" stop-color="#954d7f" stop-opacity=".24"/><stop offset="1" stop-color="#954d7f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="128" cy="128" r="124" fill="url(#aura)"/>
+  <ellipse cx="128" cy="214" rx="88" ry="10" fill="#100e20" opacity=".56"/><g transform="translate(52 71) scale(0.67)"><path d="M-24-7q22-19 46-1l-7 7q-17-13-39-6Zm4 11q21-9 35 4l-7 7q-15-12-28-11Z" fill="#dcf4cf" stroke="#18162b" stroke-width="2.2" fill-rule="evenodd"/></g>
+  <g transform="translate(3 4) scale(.98)"><g stroke-linejoin="round" stroke-linecap="round"><path d="M39 68 l2.56 4 -2.56 4 -2.56 -4Z" fill="#edffd2" stroke="none" stroke-width="2.5"/><path d="M217 172 l3.2 5 -3.2 5 -3.2 -5Z" fill="#edffd2" stroke="none" stroke-width="2.5"/><g id="body"><path d="M14 146 37 105 78 84 114 79 149 91 177 71 199 86 231 64 243 83 222 119 207 139 188 180 152 211 113 206 121 180 86 188 48 182 23 169Z" fill="#421f42" stroke="#18162b" stroke-width="4.2"/><path d="M14 146 37 105 78 84 114 79 149 91 177 71 199 86 231 64 243 83 222 119 207 139 188 180 152 211 113 206 121 180 86 188 48 182 23 169Z" fill="none" stroke="#e7b0c8" stroke-width="2.7"/><path d="M25 146 43 115 83 93 118 90 153 104 185 86 198 98 231 76 218 112 198 129 177 165 151 187 132 189 152 156 106 167 65 171 36 163Z" fill="url(#metal)" stroke="#18162b" stroke-width="4.2"/><g id="eyes"><path d="M62 124 87 118 78 130Z M36 153 96 143 81 156 70 151 61 160 51 155 45 163Z" fill="#edffd2" stroke="none" stroke-width="2.5"/></g></g></g></g>
+</svg>

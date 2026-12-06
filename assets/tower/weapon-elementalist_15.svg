@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">噬魂冰晶劍</title>
+  <defs>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="82%" y2="100%">
+      <stop offset="0" stop-color="#dabefb"/><stop offset=".38" stop-color="#7450a0"/><stop offset="1" stop-color="#302044"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop offset="0" stop-color="#7450a0" stop-opacity=".37"/><stop offset="1" stop-color="#7450a0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="128" cy="128" r="124" fill="url(#aura)"/>
+  <path d="M30 122 56 94m170 28-26-28M57 180l30 28m112-28-30 28" fill="none" stroke="#e8c9fc" stroke-width="5"/><circle cx="128" cy="126" r="102" fill="none" stroke="#e8c9fc" stroke-width="2" stroke-dasharray="42 16 4 16" opacity=".28"/>
+  <g transform="translate(6 6) scale(.95)"><g opacity=".30"><path d="M99 66 111 51l17-4 18 4 11 15-8 19-21 20-21-20Z" fill="#e8c9fc" /></g><g stroke-linejoin="round" stroke-linecap="round"><circle cx="128" cy="128" r="105" fill="none" stroke="#d3b1fa" stroke-opacity=".48" stroke-width="1.5" stroke-dasharray="30 7 2 7"/><path d="M33 76 l3.84 6 -3.84 6 -3.84 -6Z" fill="#ead0ff" stroke="none" stroke-width="2.5"/><path d="M222 167 l3.84 6 -3.84 6 -3.84 -6Z" fill="#ead0ff" stroke="none" stroke-width="2.5"/><g id="blade"><path d="M129 19 161 53 151 79 169 92 145 123 128 156 109 129 111 96 91 78 109 52Z" fill="url(#metal)" stroke="#18162b" stroke-width="4.2"/><path d="M128 39 143 88 128 136" fill="none" stroke="#d3b1fa" stroke-width="2.7"/></g><g id="grip"><path d="M117 155 139 155 135 213 147 225 128 242 109 226 120 213Z" fill="#302044" stroke="#18162b" stroke-width="4.2"/><path d="M85 143 128 151 171 143 158 165 128 161 98 165Z" fill="url(#metal)" stroke="#18162b" stroke-width="4.2"/><path d="M128 68 l8.32 13 -8.32 13 -8.32 -13Z" fill="#ead0ff" stroke="none" stroke-width="2.5"/></g></g></g>
+  <path d="M113 221l4.69 7-4.69 7-4.69-7Z" fill="#f6d1ff" stroke="none"/><path d="M143 219l6.03 9-6.03 9-6.03-9Z" fill="#f6d1ff" stroke="none"/>
+</svg>

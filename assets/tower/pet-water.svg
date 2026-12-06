@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">澤鱷</title>
+  <defs>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="82%" y2="100%">
+      <stop offset="0" stop-color="#a8e8ee"/><stop offset=".38" stop-color="#418991"/><stop offset="1" stop-color="#284956"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop offset="0" stop-color="#6567a0" stop-opacity=".29"/><stop offset="1" stop-color="#6567a0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="128" cy="128" r="124" fill="url(#aura)"/>
+  <ellipse cx="128" cy="137" rx="96" ry="88" fill="#284956" opacity=".42"/><g transform="translate(203 69) scale(0.73)"><path d="M-25 4q13-20 29-11t22 0Q15 16-3 8t-22-4Zm2 10q10-7 21-1t22 0q-7 16-18 11t-25-10Z" fill="#a8e8ee" stroke="#18162b" stroke-width="2.2" fill-rule="evenodd"/></g>
+  <g transform="translate(10 12) scale(.92)"><g stroke-linejoin="round" stroke-linecap="round"><path d="M34 68 l2.56 4 -2.56 4 -2.56 -4Z" fill="#affff1" stroke="none" stroke-width="2.5"/><path d="M222 178 l3.2 5 -3.2 5 -3.2 -5Z" fill="#affff1" stroke="none" stroke-width="2.5"/><g id="body"><path d="M12 41 55 59 86 83 110 123 122 114 111 79 137 88 155 66 170 76 200 49 192 89 209 100 239 118 231 147 199 152 172 184 172 218 143 238 102 231 64 215 47 188 23 178 57 172 77 190 106 199 124 179 113 156 75 133 52 145 56 111 25 117Z" fill="#2d284c" stroke="#18162b" stroke-width="4.2"/><path d="M12 41 55 59 86 83 110 123 122 114 111 79 137 88 155 66 170 76 200 49 192 89 209 100 239 118 231 147 199 152 172 184 172 218 143 238 102 231 64 215 47 188 23 178 57 172 77 190 106 199 124 179 113 156 75 133 52 145 56 111 25 117Z" fill="none" stroke="#beb8fc" stroke-width="2.7"/><path d="M22 54 61 73 83 97 103 132 78 123 62 133 65 106 36 106Z M123 153 146 135 172 149 158 179 160 210 142 225 109 223 82 210 110 209 132 183Z M134 103 157 80 173 91 191 78 186 99 204 108 230 122 225 138 203 141 177 155 152 139Z" fill="url(#metal)" stroke="#18162b" stroke-width="4.2"/><path d="M34 67 58 91 84 110 M149 122 165 133 184 124 M130 194 154 191 M118 207 153 205" fill="none" stroke="#beb8fc" stroke-width="2.7"/><g id="eyes"><path d="M157 107 182 103 171 115Z M196 134 224 130 216 140 211 136 205 144Z M148 165 157 160 151 177 144 183Z" fill="#affff1" stroke="none" stroke-width="2.5"/></g></g></g></g>
+</svg>

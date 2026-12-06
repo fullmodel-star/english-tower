@@ -1,0 +1,1730 @@
+/* English Tower original vector collection. */
+.towerHero,.towerWeapon,.towerPet,.towerMonster{object-fit:contain;image-rendering:auto!important}
+.heroAvatar{width:92px;height:106px;border:0;border-radius:18px;background:linear-gradient(145deg,#254858,#182d40)}
+.heroAvatar .towerHero{width:100%;height:100%}.classBtn .classIcon{width:76px;height:76px;float:left;margin-right:16px}
+.classBtn{min-height:112px}.heroName{font-size:1.15rem}.heroTop{gap:16px}
+.towerMonster{width:164px;height:164px;display:block;margin:auto}.bossStage{min-height:174px}.bossEmoji{font-size:inherit}.homeMonster .towerMonster{width:150px;height:150px}
+.weaponIcon.towerWeapon{width:76px;height:76px}.weaponIconSmall.towerWeapon{width:40px;height:40px}.familySpriteBig.towerPet{width:56px;height:56px}
+.towerShiny{filter:drop-shadow(0 0 9px #f8d778)}
+.choice:disabled{opacity:.72}.choice.correct:disabled,.choice.wrong:disabled{opacity:1}.answerExplanation{font-weight:400;color:var(--text);font-size:.95rem;line-height:1.65;margin-top:6px}
+.artEntry{display:block;width:100%;text-align:left;margin-bottom:20px!important;padding:18px!important}.artEntry span{display:block;font-size:.9rem;font-weight:400;margin-top:5px}
+.artHeader{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:22px 0}.artHeader h1{display:flex;align-items:center;gap:9px;font-size:2rem;letter-spacing:-.04em}.artCrest{width:1.16em;height:1.16em;flex:none;border-radius:6px}.toolbarArt{display:block;width:18px;height:18px;pointer-events:none}.eyebrow{font:700 .72rem system-ui,sans-serif;letter-spacing:.2em;color:#E1B86A;margin:0 0 10px}
+.artSummary{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:20px}.artSummary span{background:#1B3545;border:1px solid #355161;border-radius:12px;padding:14px;color:#B5C9D2;font-size:.82rem}.artSummary b{display:block;color:#F3D494;font-size:1.65rem;margin-bottom:5px}
+.artToolbar{display:grid;grid-template-columns:auto minmax(100px,1fr) auto minmax(80px,.6fr) auto minmax(80px,.6fr);gap:10px;align-items:center}.artToolbar p{grid-column:1/-1;margin:3px 0 0}.artToolbar input,.artToolbar select,.settingsCard select,.settingsCard input[type=password]{min-width:0;width:100%;padding:11px;border:1px solid #52748A;border-radius:8px;color:#EEF3F6;background:#142637;font:inherit}
+.artGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.artTile{position:relative;display:flex;flex-direction:column;text-align:left;margin:0;padding:16px;border:1px solid #385465;border-radius:16px;background:linear-gradient(150deg,#1C3949,#162838);transition:transform .15s,border-color .15s;overflow:hidden}.artTile:hover{transform:translateY(-3px);border-color:#CFA967;background:#234153}.artTile img{width:100%;height:auto;aspect-ratio:1;object-fit:contain}.artTile b{font-size:.98rem;color:#F3F0E7;line-height:1.5}.artTile>span:last-child{color:#A9C0CB;font-size:.76rem;line-height:1.6;margin-top:5px}.artState{font-size:.67rem;letter-spacing:.03em;color:#B3C3CF;align-self:flex-start;border:1px solid #486373;border-radius:20px;padding:3px 8px}.artState.owned{color:#A7E4C7;border-color:#4A8C79}.artPager{display:flex;justify-content:center;gap:16px;align-items:center;padding:22px 0}
+#artDialog{max-width:480px;width:calc(100% - 32px);max-height:90vh;overflow:auto;background:#183242;color:#F3F0E7;border:1px solid #6D8794;border-radius:22px;padding:28px;text-align:center}#artDialog::backdrop{background:#08121cc9;backdrop-filter:blur(5px)}.artDetailImage{display:block;width:min(100%,320px);height:auto;margin:auto}.artClose{position:absolute;right:8px;top:8px;display:grid;place-items:center;width:44px;height:44px;margin:0;padding:0;border:1px solid var(--line2);background:var(--panel);border-radius:8px}.artCloseIcon{width:22px;height:22px;pointer-events:none}.artDownload{display:inline-block;padding:12px 24px;border-radius:9px;background:#E1B86A;color:#142637;text-decoration:none;font-weight:bold}
+.settingsCard label{display:block;margin:15px 0 7px}.settingsCard input[type=checkbox]{width:20px;height:20px;vertical-align:middle;margin-right:9px}.settingsCard h2{margin-top:28px}.settingsCard p{line-height:1.7}.settingsCard button{min-height:44px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #F5D894;outline-offset:3px}.artGrid .card{grid-column:1/-1}
+html.towerReduceMotion *,html.towerReduceMotion *::before,html.towerReduceMotion *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.towerReduceMotion .screenflash,.towerReduceMotion .counterVignette{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.screenflash,.counterVignette{display:none!important}}
+@media(max-width:600px){.artGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.artTile{padding:12px}.artSummary{grid-template-columns:repeat(2,1fr)}.artToolbar{grid-template-columns:64px 1fr}.artToolbar p{grid-column:1/-1}.artHeader h1{font-size:1.65rem}.artHeader{align-items:flex-start}.artHeader button{white-space:nowrap;padding:9px}.heroAvatar{width:76px;height:90px}.heroTop{gap:10px}.weaponIcon.towerWeapon{width:58px;height:58px}.towerMonster{width:140px;height:140px}.bossStage{min-height:148px}}
+
+/* Obsidian panels, brass edges and the tower's original interface artwork. */
+:root {
+  --bg:#121421; --panel:#1d2031; --line:#625a75; --line2:#38364e;
+  --text:#f3edf0; --sub:#bcb6cd; --gold:#e7bd84;
+}
+body {
+  background:radial-gradient(ellipse at 50% 0%,#2a223b 0%,transparent 640px),var(--bg);
+  font-family:system-ui,"Microsoft JhengHei",sans-serif;
+}
+.card {background:linear-gradient(155deg,#242338,var(--panel) 72%);}
+.card.blackout {background:#10111c;}
+.towerBar {background:#171826;}
+.towerGlyph {border-radius:6px;}
+.towerSymbol {width:1.22em;height:1.22em;vertical-align:-.24em;object-fit:contain;margin-right:.25em;}
+.navIcon .towerSymbol {width:1.4em;height:1.4em;margin:0;}
+.towerTab .towerSymbol {width:1em;height:1em;}
+button:hover,.artTile:hover {background:#453c55;}
+button.primary .towerSymbol {filter:brightness(.29);}
+.heroAvatar {background:linear-gradient(145deg,#38304b,#211f33);}
+.artTile {background:linear-gradient(150deg,#2a2740,#201f32);border-color:#514966;}
+.artSummary span {background:#27243a;border-color:#514966;color:var(--sub);}
+.artState {border-color:#655a79;color:#c5bcd5;}
+.artTile>span:last-child {color:var(--sub);}
+.artToolbar input,.artToolbar select,.settingsCard select,.settingsCard input[type=password],#artDialog {
+  background:#1b1b2d;border-color:#686078;color:var(--text);
+}
+.artDownload {background:var(--gold);color:#21172a;}
+.gearIcon,.gearIconSmall {image-rendering:auto;}
+.dragonThumb {width:40px;height:40px;object-fit:contain;flex:none;}
+.dragonPortrait {width:min(180px,60vw);height:auto;display:block;margin:0 auto 4px;}
+.eventArt {width:92px;height:92px;display:block;margin:auto;}
+.towerMasthead {
+  min-height:150px;display:flex;flex-direction:column;justify-content:center;
+  padding:18px;border:1px solid #514460;border-radius:8px;margin-bottom:12px;
+  background:linear-gradient(90deg,#181626 12%,#18162615 86%),url("assets/tower-ui/gate.svg?v=forge") 68% center/cover;
+  background:linear-gradient(90deg,#181626 12%,#18162615 86%),url("assets/art2/gate.webp?v=a1") 68% center/cover,url("assets/tower-ui/gate.svg?v=forge") 68% center/cover;
+}
+.towerMasthead h1 {font-size:clamp(1.9rem,5vw,2.6rem);letter-spacing:.06em;}
+.towerMasthead .sub {margin:8px 0 0;max-width:18em;color:#d9d0e2;}
+.towerKicker {font-size:.68rem;font-weight:700;letter-spacing:.18em;color:var(--gold);}
+
+/* ===== 2026-11-07 開始畫面「星夜巨塔」封面（樣稿 A） =====
+   字型：assets/fonts（Noto Serif TC 子集＋Cinzel，皆 OFL-1.1，授權檔同資料夾）。改封面固定文字要跑 scripts/build-cover-fonts.py。 */
+@font-face{font-family:"TowerSerif";src:url(assets/fonts/notoserif-tc-900-cover.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:"TowerSerif";src:url(assets/fonts/notoserif-tc-700-cover.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Cinzel";src:url(assets/fonts/cinzel-latin-900-normal.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:"Cinzel";src:url(assets/fonts/cinzel-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+.loginGrid .towerCover{position:relative;overflow:hidden;padding:0;border:1px solid #3f5680;background:#0b1020;color:#eef3f6;isolation:isolate}
+.towerCover .tcSky{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.towerCover .tcInner{display:flex;flex-direction:column;align-items:center;padding:26px 18px 24px;max-width:520px;margin:0 auto}
+.towerCover .tcKicker{font:700 13px/1 "Cinzel",Georgia,serif;letter-spacing:.42em;margin-right:-.42em;color:#f2c879;text-shadow:0 0 12px rgba(242,200,121,.5)}
+.towerCover h1.tcTitle{margin:10px 0 4px;font:900 clamp(48px,15vw,68px)/1.08 "TowerSerif","Noto Serif TC",serif;letter-spacing:.08em;margin-right:-.08em;
+  color:#f6d27c;background:linear-gradient(180deg,#fff7dc 0%,#f6d27c 42%,#c98a2c 58%,#ffe9a8 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 3px 0 #5a3410) drop-shadow(0 0 18px rgba(255,190,90,.45))}
+.towerCover .tcTag{margin:0;font:700 15px/1.6 "TowerSerif","Noto Serif TC",serif;color:#d9e4f2;letter-spacing:.12em;text-align:center;text-shadow:0 2px 6px #000}
+.towerCover .tcStage{position:relative;width:100%;max-width:390px;height:clamp(230px,70vw,300px);margin-top:4px}
+.towerCover .tcHero{position:absolute;bottom:0;height:auto;filter:drop-shadow(0 10px 18px rgba(0,0,0,.6))}
+.towerCover .tcC{left:50%;width:52%;transform:translateX(-50%);z-index:2;animation:tcFloat 4s ease-in-out infinite}
+.towerCover .tcL{left:0;bottom:6%;width:34%;opacity:.92}
+.towerCover .tcR{right:0;bottom:6%;width:34%;opacity:.92;transform:scaleX(-1)}
+@keyframes tcFloat{50%{transform:translate(-50%,-6px)}}
+.towerCover .tcSlots{width:100%;margin-top:14px;scroll-margin-top:64px}
+.towerCover .tcSlotsH{font:700 13px/1 "Cinzel",Georgia,serif;letter-spacing:.3em;color:#9fb3cc;text-align:center;margin-bottom:10px}
+.towerCover .tcHint{margin:0;text-align:center;color:#d9e4f2;font-size:1rem;line-height:1.6;text-shadow:0 1px 4px #000}
+.towerCover button.tcSlot{display:flex;align-items:center;gap:12px;width:100%;margin:0 0 10px;padding:10px 14px;border-radius:14px;text-align:left;color:#eef3f6;min-height:72px;
+  background:linear-gradient(90deg,rgba(28,40,70,.94),rgba(18,24,44,.94));border:1px solid #3f5680;box-shadow:0 0 0 1px rgba(242,200,121,.15) inset;cursor:pointer}
+.towerCover button.tcSlot:hover,.towerCover button.tcSlot:focus-visible{border-color:#f2c879;outline:none;box-shadow:0 0 0 2px #f2c879}
+.towerCover .tcSlot img,.towerCover .tcSlotEmpty{flex:0 0 52px;width:52px;height:52px;border-radius:12px;background:#0d1426;border:1px solid rgba(242,200,121,.35);display:grid;place-items:center}
+.towerCover .tcSlotEmpty img{width:28px;height:28px;border:0;background:none}
+.towerCover .tcSlotMain{flex:1;min-width:0}
+.towerCover .tcSlotMain b{display:block;font-size:1.1rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.towerCover .tcSlotMain small{display:block;color:#a9bbd2;font-size:.875rem;margin-top:2px}
+.towerCover .tcBar{display:block;height:6px;border-radius:9px;background:#0b1224;margin-top:6px;overflow:hidden}
+.towerCover .tcBar i{display:block;height:100%;background:linear-gradient(90deg,#6fd0ff,#f2c879)}
+.towerCover .tcFloor{font:900 12px/1 "Cinzel",Georgia,serif;color:#f2c879;text-align:center}
+.towerCover .tcFloor span{display:block;font:900 24px/1 "Cinzel",Georgia,serif;margin-top:2px}
+.towerCover .tcLabel,.tcNewSheet .tcLabel{align-self:stretch;margin:8px 0 6px;font-size:1rem;color:#c5d3e6}
+.towerCover input.tcInput,.tcNewSheet input.tcInput{width:100%;min-height:50px;padding:12px 14px;border-radius:12px;border:1px solid #3f5680;background:#0d1426;color:#fff;font-size:16px}
+.towerCover input.tcInput:focus,.tcNewSheet input.tcInput:focus{border-color:#f2c879;outline:2px solid rgba(242,200,121,.5)}
+.towerCover .nameErr,.tcNewSheet .nameErr{align-self:stretch;color:#ffb4a8}
+.loginMain.towerCover button.tcGo,.tcNewSheet button.tcGo{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:360px;margin:10px auto 0;min-height:60px;border:0;border-radius:16px;padding:16px 20px;cursor:pointer;
+  font:900 22px/1 "TowerSerif","Noto Serif TC",serif;letter-spacing:.2em;color:#2a1604;
+  background:linear-gradient(180deg,#ffe7a3,#f2b84b 55%,#d98a1f);box-shadow:0 0 0 2px #fff2c4 inset,0 6px 0 #8a4d0e,0 0 28px rgba(255,184,77,.55);animation:tcPulse 2.2s ease-in-out infinite}
+.towerCover .tcCrest,.tcNewSheet .tcCrest{width:29px;height:29px;flex:none;border-radius:6px}.loginMain.towerCover button.tcGo:active,.tcNewSheet button.tcGo:active{transform:translateY(3px);box-shadow:0 0 0 2px #fff2c4 inset,0 3px 0 #8a4d0e}
+.loginMain.towerCover button.tcGo:focus-visible,.tcNewSheet button.tcGo:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@keyframes tcPulse{50%{box-shadow:0 0 0 2px #fff2c4 inset,0 6px 0 #8a4d0e,0 0 46px rgba(255,184,77,.85)}}
+@media (prefers-reduced-motion:reduce){.towerCover .tcC,.loginMain.towerCover button.tcGo{animation:none}}
+html.towerReduceMotion .towerCover .tcC,html.towerReduceMotion .loginMain.towerCover button.tcGo{animation:none}
+/* 場景固定在設計尺寸（寬 ≤400px 置中），兩側靠 overflow:visible 的延伸天空／山／地面填滿；卡片寬了也不會放大錯位 */
+.loginGrid .towerCover{background:#0c1122}
+.towerCover .tcSky{inset:auto;top:0;left:50%;width:min(100%,400px);height:auto;aspect-ratio:390/900;transform:translateX(-50%);overflow:visible}
+/* 2026-11-07 第 4 層起「題型」下拉選單：外觀對齊一般按鈕（同底色／框色／8px 圓角／字級），手機至少 44px 高；箭頭用 --sub 色畫，不加新顏色 */
+label[for=floorMode]{display:inline-block;margin:4px 8px 4px 0;vertical-align:middle}
+#floorMode{-webkit-appearance:none;appearance:none;font:inherit;font-size:1rem;line-height:1.3;min-height:44px;min-width:10em;max-width:100%;margin:4px 0 8px;padding:10px 40px 10px 14px;vertical-align:middle;color:var(--text);background-color:var(--line2);border:1px solid var(--line);border-radius:8px;cursor:pointer;background-image:linear-gradient(45deg,transparent 50%,var(--sub) 50%),linear-gradient(135deg,var(--sub) 50%,transparent 50%);background-position:calc(100% - 21px) 50%,calc(100% - 15px) 50%;background-size:6px 6px;background-repeat:no-repeat}
+#floorMode:hover{background-color:#453c55}
+#floorMode option{background:var(--panel);color:var(--text)}
+
+/* 2026-11-24 武器特殊能力說明 */
+.sub.weaponAbility {color:var(--gold);}
+/* ===== 2026-12-02 戰鬥畫面 A 案「對峙舞台」：上半場景、下半金框題目面板 ===== */
+.card.battleCard{background:linear-gradient(#26214a,#15122c);border:1.5px solid rgba(242,196,109,.55);border-radius:18px;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 10px 30px rgba(0,0,0,.45);padding:0 12px 12px}
+.battleCard .bossStage.battleScene{position:relative;height:220px;min-height:0;margin:0 -12px 10px;background-color:#10122a;background-size:cover;background-position:center 88%;background-repeat:no-repeat;border-bottom:1px solid rgba(242,196,109,.35);border-radius:17px 17px 0 0;text-align:left}
+.battleScene .sceneHero{position:absolute;left:3%;bottom:6%;height:72%;width:auto;max-width:48%;object-fit:contain;filter:drop-shadow(0 8px 6px rgba(0,0,0,.55));transform-origin:30% 100%}
+.battleScene .sceneHero.fallback{height:62%}
+.battleScene .bossEmoji{position:absolute;right:4%;bottom:7%;font-size:46px}
+.battleScene .towerMonster{width:auto;height:132px;max-width:150px;margin:0;filter:drop-shadow(0 8px 6px rgba(0,0,0,.55))}
+.battleScene .fxLayer{position:absolute;left:0;right:0;top:62%;height:0}
+.sceneHero.heroAtk{animation:heroAtk .38s ease-out}
+.sceneHero.heroHurt{animation:heroHurt .4s ease}
+@keyframes heroAtk{0%{transform:translateX(0)}35%{transform:translateX(16px) scale(1.04)}100%{transform:translateX(0)}}
+@keyframes heroHurt{0%,100%{transform:translateX(0);filter:drop-shadow(0 8px 6px rgba(0,0,0,.55))}30%{transform:translateX(-10px) rotate(-3deg);filter:brightness(1.6) drop-shadow(0 0 10px #ff5b6b)}65%{transform:translateX(4px)}}
+.battleCard .word{font-size:2.1rem;text-align:center;margin:4px 0 0;text-shadow:0 0 18px rgba(242,196,109,.35)}
+.battleCard .word.cloze{font-size:1.15rem;text-align:left;text-shadow:none}
+.battleCard .pos{text-align:center}
+.battleCard .choices{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.battleCard .choice{min-width:0;overflow-wrap:anywhere;min-height:64px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 10px;font-size:1.05rem;border-radius:12px;background:#0f0d22;border:1.5px solid #5a4f96;margin:0}
+.battleCard .choice:not(:disabled):hover{border-color:#f2c46d}
+.battleCard .choices .choice:last-child:nth-child(odd){grid-column:1/-1}
+@media(max-width:600px){.battleCard .bossStage.battleScene{height:200px}.battleScene .towerMonster{height:116px;max-width:132px}}
+@media(prefers-reduced-motion:reduce){.sceneHero.heroAtk,.sceneHero.heroHurt{animation:none}}
+.battleCard .choice.correct{background:#16351f;border-color:#7fe08a}
+.battleCard .choice.wrong{background:#3a1520;border-color:#ff5b6b}
+@media(min-width:601px){.battleCard .bossStage.battleScene{height:300px;background-position:center 84%}.battleScene .sceneHero{height:66%;left:6%}.battleScene .bossEmoji{right:7%}.battleScene .towerMonster{height:150px;max-width:180px}}
+/* 12-02 審查：矮螢幕（橫放平板、小手機）場景縮矮，題目與選項留在首屏 */
+@media(min-width:601px) and (max-height:820px){.battleCard .bossStage.battleScene{height:210px}.battleScene .towerMonster{height:120px}}
+@media(max-height:700px){.battleCard .bossStage.battleScene{height:160px;background-position:center 80%}.battleScene .towerMonster{height:96px}}
+/* ===== 2026-12-02 首頁「塔前廣場」（方案一）：上半場景、下半金框面板、其餘收進行囊 ===== */
+.card.homeScene{position:relative;padding:12px;min-height:400px;background-color:#10122a;background-size:cover;background-position:center 88%;background-repeat:no-repeat;border:1.5px solid rgba(242,196,109,.55);border-radius:18px;display:flex;flex-direction:column}
+.homeTopRow{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.homeHeroChip{background:rgba(10,9,26,.72);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:8px 10px;max-width:78%;backdrop-filter:blur(2px)}
+.homeHeroChip .heroName{font-size:1rem}.homeHeroChip .heroSub{font-size:.78rem}.homeHeroChip .row{font-size:.8rem;margin:2px 0 0}
+.homeIconBtn{padding:8px 10px;background:rgba(10,9,26,.72);border-radius:50%}
+.homeFloorTitle{text-align:center;margin:10px 0 0;text-shadow:0 2px 8px #000}
+.homeFloorTitle b{display:block;font-size:2rem;color:#f6d58c;letter-spacing:.06em;text-shadow:0 2px 0 #7a4b10,0 0 18px rgba(242,196,109,.5)}
+.homeFloorTitle span{font-size:.85rem;color:#e8e2ff}
+.homeStage{position:relative;flex:1;min-height:190px}
+.homeHero{position:absolute;left:0;bottom:0;width:46%;height:100%;display:flex;align-items:flex-end}
+.homeHeroImg{max-width:100%;max-height:180px;object-fit:contain;filter:drop-shadow(0 8px 6px rgba(0,0,0,.55))}
+.homeHero.awakened .homeHeroImg{filter:drop-shadow(0 0 10px rgba(242,196,109,.6)) drop-shadow(0 8px 6px rgba(0,0,0,.55))}
+.homePets{position:absolute;left:38%;bottom:0;display:flex;gap:2px;align-items:flex-end}
+.homePets .homePetIcon{font-size:40px;background:none;border:0;padding:0;position:relative}
+.homePets .homePetIcon .lv{position:absolute;right:-4px;bottom:0;font-size:10px;background:#0009;border-radius:8px;padding:0 4px;color:#f2c46d}
+.homeGuard{position:absolute;right:0;bottom:0;text-align:center}
+.homeGuard .floorBossEmoji{margin:0}.homeGuard .towerMonster{width:auto;height:120px;max-width:140px;margin:0 auto;filter:drop-shadow(0 8px 6px rgba(0,0,0,.55))}
+.homeGuardTag{display:inline-block;margin-top:2px;font-size:.75rem;background:rgba(10,9,26,.75);border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:2px 8px;line-height:1.35}
+.homeChips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.homeChip{display:inline-flex;align-items:center;gap:4px;margin:0;padding:3px 9px 3px 4px;font-size:.78rem;background:rgba(10,9,26,.78);border:1px solid rgba(255,255,255,.16);border-radius:16px;color:var(--text);min-height:0}
+.homeChip.awakened{border-color:rgba(242,196,109,.7)}
+.homeChip .weaponIconSmall.towerWeapon,.homeChip .gearIconSmall,.homeChip .dragonThumb{width:24px;height:24px}
+.homeChip.dragonBadge{margin:0;max-width:100%}
+.card.homePanel{background:linear-gradient(#26214a,#15122c);border:1.5px solid rgba(242,196,109,.55);border-radius:18px;box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
+.homeGo{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:72px;font-size:1.45rem;font-weight:900;border-radius:14px;background:linear-gradient(#f6d58c,#d9a043);color:#3a2306;border:2px solid #fff3c4;box-shadow:0 6px 0 #8a5a17,0 10px 22px rgba(0,0,0,.4);margin:4px 0 12px}
+.homeGo .towerSymbol{width:38px;height:38px}
+.homeGo span{display:flex;flex-direction:column;align-items:center;line-height:1.2}.homeGo small{font-size:.8rem;font-weight:600;opacity:.8}
+.homeBigCards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:4px}
+.homeBigCard{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;margin:0;padding:12px 4px 10px;border-radius:14px;background:linear-gradient(#2e2860,#1a1638);border:1.5px solid #5a4f96;color:var(--text);min-height:112px}
+.homeBigCard:not(:disabled):hover{border-color:#f2c46d}
+.homeBigCard .homeBigIcon{width:44px;height:44px}
+.homeBigCard b{font-size:1rem}.homeBigCard small{font-size:.72rem;color:var(--sub);text-align:center}
+.homeBadge,.homeNew{position:absolute;top:-6px;right:-4px;min-width:22px;height:22px;border-radius:11px;background:#e5484d;color:#fff;font-size:.75rem;font-weight:800;display:grid;place-items:center;padding:0 5px;box-shadow:0 0 0 2px #15122c}
+.homeNew{background:#f2c46d;color:#3a2306}
+.homeDot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#e5484d;margin-left:4px;vertical-align:top}
+.homeBagBtn{position:relative;display:flex;align-items:center;gap:10px;width:100%;margin:0 0 12px;padding:12px 16px;border-radius:14px;background:linear-gradient(#2a2350,#1a1636);border:1.5px solid rgba(242,196,109,.45);color:var(--text)}
+.homeBagBtn .towerSymbol{width:30px;height:30px}.homeBagBtn b{font-size:1.1rem}.homeBagBtn small{color:var(--sub);font-size:.8rem}
+.homeBag{display:none}.homeBag.open{display:block}
+@media(min-width:601px){.card.homeScene{min-height:460px}.homeHeroImg{max-height:230px}.homeGuard .towerMonster{height:150px;max-width:180px}.homeStage{min-height:240px}}
+/* 12-02 全面重畫：新怪物圖保留整張畫布（魔王比小怪大的比例畫在圖裡），框要放大才跟主角等比 */
+.battleScene .towerMonster{height:176px;max-width:176px}
+.homeGuard .towerMonster{height:160px;max-width:160px}
+@media(max-width:600px){.battleScene .towerMonster{height:156px;max-width:156px}}
+@media(max-height:700px){.battleScene .towerMonster{height:128px;max-width:128px}}
+@media(min-width:601px){.battleScene .towerMonster{height:200px;max-width:200px}.homeGuard .towerMonster{height:190px;max-width:190px}}
+
+/* ===== 2026-12-02 畫面改版第二輪：進層入口／討伐成功開箱／力竭／飄字／單字卡／劇情插圖 ===== */
+.card.gateScene,.card.victoryScene,.card.failScene{position:relative;padding:12px;background-color:#10122a;background-size:cover;background-position:center 85%;border:1.5px solid rgba(242,196,109,.55);border-radius:18px;overflow:hidden}
+.gateTitle,.victoryTitle{text-align:center;text-shadow:0 2px 8px #000}
+.gateTitle b{display:block;font-size:2rem;color:#f6d58c;letter-spacing:.06em;text-shadow:0 2px 0 #7a4b10,0 0 18px rgba(242,196,109,.5)}
+.gateTitle span{font-size:.85rem;color:#e8e2ff}
+.gateStage{position:relative;display:flex;align-items:flex-end;justify-content:space-between;min-height:200px;margin-top:6px}
+.gateHero .sceneHero{position:static;height:170px;max-width:none;width:auto}
+.gateVs{align-self:center;font:900 1.6rem Georgia,serif;color:#f2c46d;text-shadow:0 0 12px #f2c46d,0 2px 0 #7a4b10}
+.gateGuard{text-align:center}.gateGuard .towerMonster{width:180px;height:180px;margin:0 auto}
+.gateGuard.shiny .towerMonster{filter:drop-shadow(0 0 12px #f8d778)}
+.card.gatePanel,.card.victoryPanel{background:linear-gradient(#26214a,#15122c);border:1.5px solid rgba(242,196,109,.55);border-radius:18px}
+.victoryTitle{font:900 1.7rem/1.2 "Noto Serif TC",serif;color:#f6d58c;display:flex;align-items:center;justify-content:center;gap:8px}
+.victoryTitle .towerSymbol{width:34px;height:34px}
+.victoryChest{position:relative;text-align:center;margin:6px 0 4px}
+.chestBox{position:relative;width:190px;height:190px;margin:0 auto;animation:chestHop .5s ease-in-out 2}
+.chestBox img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 10px 8px rgba(0,0,0,.6));transition:opacity .2s,transform .35s cubic-bezier(.2,1.6,.4,1)}
+.chestBox .chestOpen{opacity:0;transform:scale(.85)}
+.chestBox.opened .chestClosed{opacity:0}.chestBox.opened .chestOpen{opacity:1;transform:scale(1.08)}
+.chestBox.opened{animation:none}
+.chestBox .chestFallback{width:150px;height:150px}
+@keyframes chestHop{0%,100%{transform:translateY(0)}40%{transform:translateY(-10px) rotate(-3deg)}70%{transform:translateY(0) rotate(2deg)}}
+.lootBadge{display:inline-flex;align-items:center;gap:10px;margin-top:4px;padding:6px 16px;border-radius:20px;background:rgba(10,9,26,.82);border:1.5px solid #8a7bc4;font-weight:700}
+.lootBadge b{display:inline-flex;align-items:center;gap:4px;font-size:1.5rem;color:#f6d58c}
+.lootBadge .towerSymbol{width:26px;height:26px}
+.lootBadge.tier-rare{border-color:#4aa3ff}.lootBadge.tier-epic{border-color:#b07bff}.lootBadge.tier-legend{border-color:#f2c46d;box-shadow:0 0 16px rgba(242,196,109,.5)}
+.victoryPanel .sysmsg{border-left:3px solid #f2c46d;background:rgba(242,196,109,.08)}
+.srOnly{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.failScene{text-align:center}
+.failHero img{height:170px;width:auto;object-fit:contain;filter:drop-shadow(0 8px 6px rgba(0,0,0,.6))}
+.failHero img.gray{filter:grayscale(1) brightness(.7) drop-shadow(0 8px 6px rgba(0,0,0,.6));transform:rotate(-8deg) translateY(10px)}
+.failScene h1{color:#ff8a8a;justify-content:center}
+.floatText{background:rgba(10,9,26,.88);border:1.5px solid rgba(242,196,109,.75);border-radius:14px;padding:8px 14px;color:#f6d58c;text-shadow:0 1px 0 #000;box-shadow:0 8px 24px rgba(0,0,0,.5);font-size:1.05rem;line-height:1.45;z-index:90}
+.battleCry{text-shadow:0 2px 0 #7a4b10,0 0 14px rgba(242,196,109,.8);-webkit-text-stroke:1px #3a2306}
+.flashWrap{margin:10px 0}
+.flashCard{background:linear-gradient(#2e2860,#1a1638);border:1.5px solid rgba(242,196,109,.55);border-radius:16px;padding:16px 14px;text-align:center}
+.flashCount{font-size:.8rem;color:var(--sub)}
+.flashWord{font:700 2.4rem Georgia,serif;color:#fff8e6;text-shadow:0 0 18px rgba(242,196,109,.4)}
+.flashZh{font-size:1.4rem;color:#f6d58c;margin:4px 0}
+.flashEx{font-size:.95rem;margin-top:8px;line-height:1.6}
+.flashNav{display:flex;justify-content:center;gap:10px;margin-top:12px}
+.flashNav button{min-width:56px;min-height:48px;font-size:1.2rem;margin:0}
+.flashAll{margin-top:12px}.flashAll summary{cursor:pointer;color:var(--sub)}
+.card.storyScene{background-size:cover;background-position:center top;min-height:420px;display:flex;flex-direction:column;justify-content:flex-end}
+@media(min-width:601px){.gateHero .sceneHero{height:220px}.gateGuard .towerMonster{width:220px;height:220px}.chestBox{width:230px;height:230px}.card.storyScene{min-height:520px}}
+@media(prefers-reduced-motion:reduce){.chestBox,.chestBox img{animation:none;transition:none}}
+/* 奇遇共用版面（12-02）：頂部場景＋角色立繪，選項用戰鬥的金框樣式 */
+.card.encScreen{background:linear-gradient(#26214a,#15122c);border:1.5px solid rgba(242,196,109,.55);border-radius:18px;padding:0 12px 12px;overflow:hidden}
+.encScreen .encSceneTop{margin:0 -12px 10px;padding:12px 12px 6px;background-color:#10122a;background-size:cover;background-position:center 85%;border-bottom:1px solid rgba(242,196,109,.35);text-align:center;min-height:120px}
+.encScreen .encSceneTop h1{justify-content:center;color:#f6d58c;text-shadow:0 2px 8px #000;margin:0}
+.encScreen .encPortrait{display:block;height:190px;width:auto;max-width:90%;margin:4px auto 0;object-fit:contain;filter:drop-shadow(0 8px 6px rgba(0,0,0,.55))}
+.encScreen .encSceneTop .encArtBig{width:110px;height:110px}
+.card.encScreen .encOpt{background:#0f0d22;border:1.5px solid #5a4f96;border-radius:12px;color:var(--text)}
+.card.encScreen .encOpt:not([disabled]):hover{border-color:#f2c46d}
+.card.encScreen .choice{background:#0f0d22;border:1.5px solid #5a4f96;border-radius:12px;text-align:center;font-size:1.05rem}
+.card.encScreen .choice.correct{background:#16351f;border-color:#7fe08a}.card.encScreen .choice.wrong{background:#3a1520;border-color:#ff5b6b}
+@media(min-width:601px){.encScreen .encPortrait{height:240px}}
+
+/* ===== 2026-12-03 第三輪：選單類畫面（武器庫／裝備庫／天賦樹／塔地圖／成就／寵物牧場／龍窩／選職業） ===== */
+.card.shopCard{background:linear-gradient(#26214a,#15122c);border:1.5px solid rgba(242,196,109,.55);border-radius:18px;padding:0 12px 12px;overflow:hidden}
+.sceneHeader{margin:0 -12px 12px;padding:14px 14px 12px;min-height:150px;background-color:#10122a;background-size:cover;background-position:center 70%;border-bottom:1px solid rgba(242,196,109,.35);display:flex;flex-direction:column;justify-content:flex-end}
+.sceneHeader h1{margin:0;color:#f6d58c;text-shadow:0 2px 8px #000}
+.sceneSub{font-size:.85rem;color:#e8e2ff;text-shadow:0 1px 4px #000}
+.shopDetail .weapon{background:rgba(242,196,109,.07);border:1.5px solid rgba(242,196,109,.5);border-radius:14px}
+.shopDetail .weaponIcon.towerWeapon{width:96px;height:96px}
+.wGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0}
+.wTile{display:flex;flex-direction:column;align-items:center;gap:2px;margin:0;padding:6px 4px;border-radius:12px;background:#0f0d22;border:1.5px solid #3d3670;color:var(--text);min-height:0}
+.wTile .wTileIcon{width:56px;height:56px}
+.wTileName{font-size:.72rem;line-height:1.2;text-align:center;max-height:2.4em;overflow:hidden}
+.wTileTag{font-size:.68rem;color:var(--sub)}
+.wTile.rar-1{border-color:#3d7bd6}.wTile.rar-2{border-color:#9a64e6}.wTile.rar-3{border-color:#f2c46d;box-shadow:0 0 10px rgba(242,196,109,.35)}
+.wTile.sel{outline:3px solid #f6d58c;outline-offset:1px}
+.wTile.notOwned .wTileIcon{filter:grayscale(.85) brightness(.75)}
+.armoryStage{display:flex;align-items:flex-end;justify-content:center;gap:8px;margin-top:6px}
+.armoryHero{height:150px;width:auto;filter:drop-shadow(0 8px 6px rgba(0,0,0,.55))}
+.armorySlots{display:grid;grid-template-columns:repeat(2,auto);gap:6px}
+.armorySlot{display:inline-flex;align-items:center;gap:4px;background:rgba(10,9,26,.8);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:3px 8px 3px 4px;font-size:.8rem}
+.armorySlot .gearIconSmall{width:28px;height:28px}
+.armorySlot.t3,.armorySlot.t4,.armorySlot.t5{border-color:#f2c46d}
+.talentTree{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding-bottom:18px}
+.talentTree .tRoot{position:absolute;left:8%;right:8%;bottom:0;height:10px;border-radius:6px;background:linear-gradient(90deg,#5b3c1f,#8a5a2b,#5b3c1f);box-shadow:0 0 12px rgba(242,196,109,.3)}
+.tBranch{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;background:rgba(15,13,34,.75);border:1.5px solid #3d3670;border-radius:14px;padding:10px 6px}
+.tBranch.maxed{border-color:#f2c46d}
+.tNodes{display:flex;flex-direction:column;align-items:center;gap:5px;padding:4px 0;position:relative}
+.tNodes:before{content:"";position:absolute;top:6px;bottom:6px;left:50%;width:4px;margin-left:-2px;background:#5b3c1f;border-radius:2px}
+.tNode{position:relative;width:18px;height:18px;border-radius:50%;background:#2a2550;border:2px solid #6b5fa8}
+.tNode.on{background:radial-gradient(#fff3c4,#f2c46d 60%,#c98a2e);border-color:#fff3c4;box-shadow:0 0 10px #f2c46d}
+.tLabel{font-weight:700}.tLabel span{display:block;font-size:.8rem;color:#f6d58c}
+.talentAvail{color:#f6d58c;font-size:1.1rem}
+.towerClimb{display:flex;flex-direction:column;gap:8px;margin:10px 0}
+.towerMapHeaderFix{}
+.shopCard .sceneHeader[style*="scene-towermap"]{background-position:center 100%;min-height:170px}
+.mapZone{border-radius:14px;background-size:cover;background-position:center 70%;border:1px solid rgba(242,196,109,.35);padding:8px}
+.mapZoneName{font-weight:800;color:#f6d58c;text-shadow:0 2px 6px #000;margin-bottom:6px}.mapZoneName span{font-weight:400;font-size:.75rem;color:#e8e2ff;margin-left:8px}
+.mapZone .towerMapGrid{display:flex;flex-wrap:wrap-reverse;gap:5px;grid-template-columns:none}
+.mapZone .mapCell{width:42px;height:42px;border-radius:50%;background:rgba(10,9,26,.78);border:1.5px solid rgba(255,255,255,.25);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.72rem;line-height:1}
+.mapZone .mapCell.cleared{background:rgba(242,196,109,.25);border-color:#f2c46d;cursor:pointer}
+.mapZone .mapCell.current{background:#f2c46d;color:#3a2306;border-color:#fff3c4;box-shadow:0 0 14px #f2c46d;transform:scale(1.15)}
+.mapZone .mapCell .towerSymbol{width:14px;height:14px}
+.medalWall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0}
+.medal{text-align:center;padding:10px 6px;border-radius:14px;background:rgba(15,13,34,.75);border:1.5px solid #3d3670;font-size:.85rem}
+.medal .medalDisc{width:64px;height:64px;margin:0 auto 6px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(#3a3460,#1d1a38);border:3px solid #4a4380}
+.medal .medalDisc .towerSymbol{width:38px;height:38px;filter:grayscale(1) brightness(.6)}
+.medal.got{border-color:#f2c46d}
+.medal.got .medalDisc{background:radial-gradient(#fff3c4,#f2c46d 55%,#a8701f);border-color:#fff3c4;box-shadow:0 0 14px rgba(242,196,109,.6)}
+.medal.got .medalDisc .towerSymbol{filter:none}
+.medal .sub{font-size:.72rem}
+.ranchStage{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:4px;margin-top:8px}
+.ranchPet .ranchPetImg{width:56px;height:56px;filter:drop-shadow(0 6px 4px rgba(0,0,0,.5))}
+.ranchPet.active .ranchPetImg{width:70px;height:70px}
+.ranchEmpty{text-align:center;font-size:.85rem;text-shadow:0 1px 4px #000}.ranchEgg{width:64px;height:64px}
+.ranchRules{margin-bottom:10px}.ranchRules summary{cursor:pointer;color:var(--sub)}
+.denEggWait{text-align:center}.denEggImg{width:96px;height:96px}
+.classCards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0}
+.classCard{display:flex;flex-direction:column;align-items:center;gap:4px;margin:0;padding:10px 8px;border-radius:16px;background:linear-gradient(#2e2860,#1a1638);border:1.5px solid #5a4f96;color:var(--text);min-height:0}
+.classCard:hover{border-color:#f2c46d}
+.classCardImg{height:150px;width:auto;max-width:100%;object-fit:contain;filter:drop-shadow(0 8px 6px rgba(0,0,0,.55))}
+.classCard b{font-size:1.15rem;color:#f6d58c}.classCard .sub{font-size:.78rem;text-align:center}
+@media(min-width:601px){.wGrid{grid-template-columns:repeat(6,minmax(0,1fr))}.medalWall{grid-template-columns:repeat(4,minmax(0,1fr))}.classCards{grid-template-columns:repeat(4,minmax(0,1fr))}.sceneHeader{min-height:200px}.armoryHero{height:190px}}
+.shopDetail .weapon{display:flex;flex-direction:column;align-items:stretch;gap:8px}.shopDetail .weapon>div:last-child{display:flex;flex-wrap:wrap;gap:6px}.shopDetail .weapon>div:last-child button{flex:1 1 auto;margin:0;white-space:nowrap}
+
+/* ---------- 2026-12-03 召喚大招能量槽(SPEC §60) ---------- */
+.summonDock{display:flex;align-items:center;gap:8px;margin:8px 0 4px}
+.summonBar{position:relative;flex:1;height:16px;border-radius:9px;background:rgba(20,14,40,.75);border:2px solid #6b4fa0;overflow:hidden;box-shadow:inset 0 2px 4px rgba(0,0,0,.5)}
+.summonFill{height:100%;background:linear-gradient(90deg,#b77a1c,#f2c46d 60%,#fff2c4);transition:width .45s cubic-bezier(.2,.9,.3,1.2);box-shadow:0 0 10px rgba(242,196,109,.7)}
+.summonLbl{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:#fff;text-shadow:0 1px 2px #000;letter-spacing:.5px}
+.summonBtn{flex:none;padding:8px 14px;border-radius:12px;border:2px solid #fff2c4;background:linear-gradient(180deg,#ffd77a,#e09a26);color:#3a2306;font-weight:900;font-size:15px;box-shadow:0 4px 0 #8a4d0e,0 0 18px rgba(255,184,77,.8);animation:summonPulse 1s ease-in-out infinite}
+.summonBtn:disabled{animation:none;filter:grayscale(.6);opacity:.75}
+.summonNote{flex:none;font-size:12px;color:#f2c46d;font-weight:700}
+.summonDock.ready .summonBar{border-color:#f2c46d;box-shadow:0 0 12px rgba(242,196,109,.8)}
+@keyframes summonPulse{50%{transform:scale(1.06);box-shadow:0 4px 0 #8a4d0e,0 0 30px rgba(255,184,77,1)}}
+@media (prefers-reduced-motion: reduce){.summonBtn{animation:none}.summonFill{transition:none}}
+
+/* ---------- 2026-12-03 第四輪:故事日誌/回聲之塔/能力總覽/屬性點/試煉 ---------- */
+.logZone{margin:0 0 14px}
+.logZoneArt{height:96px;border-radius:12px;background-size:cover;background-position:center 60%;display:flex;align-items:flex-end;padding:8px 10px;margin-bottom:8px;border:1px solid rgba(242,196,109,.35)}
+.logZoneArt span{color:#f6d58c;font-weight:800;text-shadow:0 2px 6px #000}
+.logEntry{position:relative;margin:0 0 8px 10px;padding:10px 12px 10px 14px;border-radius:10px;background:linear-gradient(180deg,#f3e3bf,#e2c993);color:#3a2306;line-height:1.55;box-shadow:0 3px 0 #8a6a2e,0 4px 10px rgba(0,0,0,.35)}
+.logEntry::before{content:"";position:absolute;left:-10px;top:12px;width:8px;height:8px;border-radius:50%;background:#f2c46d;box-shadow:0 0 6px #f2c46d}
+.logFloor{display:inline-block;font-size:12px;background:#6b4fa0;color:#fff;border-radius:6px;padding:1px 7px;margin-bottom:4px}
+.echoZone{margin-bottom:10px}
+.echoGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.echoTile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px 8px;margin:0;border-radius:12px;background:rgba(20,14,40,.72);border:1px solid rgba(242,196,109,.4);min-height:0}
+.echoTile img{width:64px;height:64px;object-fit:contain;filter:drop-shadow(0 3px 3px rgba(0,0,0,.6))}
+.echoNum{font-size:11px;color:#f2c46d;font-weight:800}
+.echoName{font-size:12px;line-height:1.25;color:#fff;text-align:center}
+.statTiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 12px}
+.statTile{display:flex;flex-direction:column;align-items:center;padding:10px 6px;border-radius:12px;background:rgba(20,14,40,.72);border:1px solid rgba(242,196,109,.4)}
+.statTile b{font-size:26px;color:#f6d58c;line-height:1.1}
+.statTile small{color:#c9bfe6}
+.statAvail{align-self:flex-start;margin-top:6px;padding:3px 10px;border-radius:999px;background:rgba(13,11,31,.7);border:1px solid #6b4fa0;color:#fff}
+.statAvail.has{border-color:#f2c46d;box-shadow:0 0 12px rgba(242,196,109,.7)}
+.statAvail b{color:#f6d58c}
+.statCard{display:flex;align-items:center;gap:10px;padding:10px;border-radius:12px;background:rgba(20,14,40,.6);border:1px solid rgba(242,196,109,.3);margin-bottom:8px}
+.statInfo{flex:1}
+.statBar{height:8px;border-radius:6px;background:rgba(255,255,255,.12);margin-top:6px;overflow:hidden}
+.statBar i{display:block;height:100%;background:linear-gradient(90deg,#b77a1c,#f2c46d)}
+@media(min-width:601px){.echoGrid{grid-template-columns:repeat(5,minmax(0,1fr))}.statTiles{grid-template-columns:repeat(4,minmax(0,1fr))}.logZoneArt{height:140px}}
+
+/* ---------- 2026-12-03 §61 大招小挑戰/小招 ---------- */
+.summonBtn.small{padding:6px 12px;font-size:14px;background:linear-gradient(180deg,#9fd8ff,#3f8fd6);border-color:#e3f4ff;color:#08213a;box-shadow:0 3px 0 #1d4f80,0 0 12px rgba(120,190,255,.7);animation:none}
+.sumChal{position:fixed;inset:0;z-index:9000;display:flex;align-items:center;justify-content:center;padding:16px;background:radial-gradient(circle at 50% 40%,rgba(80,40,140,.55),rgba(8,6,20,.92));animation:sumChalIn .25s ease-out}
+@keyframes sumChalIn{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+.sumChalBox{width:min(380px,100%);padding:18px 16px;border-radius:18px;background:linear-gradient(180deg,#2a2160,#15112e);border:2px solid #f2c46d;box-shadow:0 0 30px rgba(242,196,109,.5);text-align:center;color:#fff}
+.sumChalTitle{font-weight:900;font-size:18px;color:#f6d58c;margin-bottom:8px}
+.sumChalTime{height:8px;border-radius:6px;background:rgba(255,255,255,.15);overflow:hidden;margin-bottom:10px}
+.sumChalTime i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#ff7a3a,#ffd34d);transition:width .1s linear}
+.sumChalDots{display:flex;gap:6px;justify-content:center;margin-bottom:10px}
+.sumChalDots span{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.25)}
+.sumChalDots span.done{background:#f2c46d}.sumChalDots span.cur{background:#fff;box-shadow:0 0 8px #fff}
+.sumChalWord{font-size:34px;font-weight:900;letter-spacing:.5px;margin:6px 0 14px;text-shadow:0 0 14px rgba(160,120,255,.9);word-break:break-word}
+.sumChalOpts{display:grid;gap:8px}
+.sumChalOpt{margin:0;padding:12px;border-radius:12px;font-size:17px;font-weight:700;background:#3a2f7a;color:#fff;border:1px solid rgba(255,255,255,.25)}
+.sumChalOpt.ok{background:#2f8a4a;border-color:#9ff0b4}.sumChalOpt.bad{background:#8a2f3a;border-color:#ffb0b8}
+.sumChalResult{font-size:20px;font-weight:800;color:#c9bfe6}
+.sumChalMult{font-size:40px;font-weight:900;color:#ffd34d;text-shadow:0 0 18px rgba(255,200,80,.9);margin-top:6px}
+@media (prefers-reduced-motion: reduce){.sumChal{animation:none}.sumChalTime i{transition:none}}
+
+/* ---------- 2026-12-03 §62 首頁全螢幕(像電玩主畫面,一頁塞滿不上下捲) ---------- */
+.homeDock{display:flex;gap:8px}
+.homeDock .homeBagBtn{margin:0}
+.homeHuntBtn{flex:0 0 auto;width:auto}
+.homeBrandStrip{display:block;width:100%;margin:6px 0 0;padding:4px;background:none;border:0;color:var(--sub);font-size:.72rem;letter-spacing:.04em;opacity:.8;min-height:0}
+.homeSheetHead{display:none}
+.homeScrim{display:none}
+body.gameHome{height:100vh;height:100dvh;overflow:hidden;padding:8px 10px calc(6px + env(safe-area-inset-bottom));display:flex;flex-direction:column}
+body.gameHome .towerBar{flex:none;width:100%;margin:-8px auto 6px;position:static}
+body.gameHome #app{flex:1 1 auto;min-height:0;width:100%;display:flex;flex-direction:column;gap:8px}
+body.gameHome #app>.card,body.gameHome #app>.homeDock{margin:0}
+body.gameHome .card.homeScene{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;padding:10px}
+body.gameHome .homeFloorTitle{margin-top:4px}
+body.gameHome .homeStage{flex:1 1 auto;min-height:90px}
+body.gameHome .homeHeroImg{max-height:100%;height:100%;width:auto;object-fit:contain}
+body.gameHome .homeGuard .towerMonster{height:clamp(64px,19vh,230px);max-width:clamp(80px,30vw,240px)}
+body.gameHome .homeChips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;flex:none}
+body.gameHome .homeChips::-webkit-scrollbar{display:none}
+body.gameHome .homeChip{flex:none;white-space:nowrap}
+body.gameHome .card.homePanel{flex:none;padding:10px}
+body.gameHome .homePanel .sysmsg{margin:0 0 8px;padding:6px 10px}
+body.gameHome .homeGo{min-height:62px;margin-bottom:8px}
+body.gameHome .homeBigCard{padding:8px 4px 6px}
+body.gameHome .homeBigCard .homeBigIcon{width:34px;height:34px}
+body.gameHome .homeHint{display:none}
+body.gameHome .homeDock{flex:none}
+body.gameHome .homeDock .homeBagBtn{padding:9px 14px;flex:1 1 auto}
+body.gameHome .homeDock .homeHuntBtn{flex:0 0 auto}
+body.gameHome .homeBrandStrip{flex:none;margin:0;padding:0 4px}
+/* 下方滑出面板 */
+body.gameHome .homeSheet,body.gameLogin .homeSheet{display:none;position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:min(760px,100%);max-height:80vh;max-height:80dvh;overflow-y:auto;overscroll-behavior:contain;z-index:60;margin:0;border-radius:18px 18px 0 0;padding:6px 14px calc(14px + env(safe-area-inset-bottom));box-shadow:0 -10px 30px rgba(0,0,0,.6);animation:homeSheetUp .22s ease-out}
+body.gameHome .homeSheet.open,body.gameLogin .homeSheet.open{display:block}
+body.gameHome .homeSheetHead,body.gameLogin .homeSheetHead{display:flex;align-items:center;justify-content:space-between;position:sticky;top:-6px;z-index:1;margin:0 -14px 6px;padding:10px 14px 8px;background:inherit;background-color:var(--panel);border-bottom:1px solid var(--line2)}
+body.gameHome .homeSheetHead b,body.gameLogin .homeSheetHead b{display:flex;align-items:center;gap:6px;font-size:1.05rem}
+.homeSheetClose{margin:0;min-height:36px;min-width:36px;padding:4px 10px;border-radius:10px}
+body.gameHome.sheetOpen .homeScrim,body.gameLogin.sheetOpen .homeScrim{display:block;position:fixed;inset:0;background:rgba(5,4,15,.62);z-index:55}
+body.gameHome #rdgFoot,body.gameLogin #rdgFoot{display:none!important}
+body.gameHome.footOpen #rdgFoot,body.gameLogin.footOpen #rdgFoot{display:block!important;position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:min(760px,100%);max-height:80vh;max-height:80dvh;overflow-y:auto;z-index:60;margin:0;background:var(--panel);border-radius:18px 18px 0 0;padding:16px 14px calc(16px + env(safe-area-inset-bottom));box-shadow:0 -10px 30px rgba(0,0,0,.6)}
+@keyframes homeSheetUp{from{transform:translate(-50%,40px);opacity:0}to{transform:translate(-50%,0);opacity:1}}
+@media (prefers-reduced-motion: reduce){body.gameHome .homeSheet,body.gameLogin .homeSheet{animation:none}}
+/* 矮螢幕(iPhone SE 之類):再壓縮 */
+body.gameHome .card.homeScene{overflow:hidden}
+@media (max-height:760px){
+  body.gameHome .homeStage{min-height:60px}
+  body.gameHome .homeBigCard .homeBigIcon{width:28px;height:28px}
+  body.gameHome .homeBigCard{padding:6px 4px;min-height:0;flex-direction:row;justify-content:center;gap:6px}
+  body.gameHome .homeBigCard small{display:none}
+  body.gameHome .homeDock .homeBagBtn{padding:7px 12px}
+  body.gameHome .homeDock .homeBagBtn small{display:none}
+}
+@media (max-height:720px){
+  body.gameHome .homeFloorTitle b{font-size:1.5rem}
+  body.gameHome .homeGo{min-height:52px;font-size:1.25rem}
+  body.gameHome .homeBigCard small{display:none}
+  body.gameHome .homeTopRow .heroSub{font-size:.72rem}
+}
+/* 電腦橫向:場景在左、操作在右 */
+@media (min-width:900px){
+  body.gameHome .towerBar{max-width:1280px}
+  body.gameHome #app{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 380px;grid-template-rows:minmax(0,1fr) auto auto;gap:10px}
+  body.gameHome .card.homeScene{grid-column:1;grid-row:1 / span 3}
+  body.gameHome .card.homePanel{grid-column:2;grid-row:1;display:flex;flex-direction:column;justify-content:center}
+  body.gameHome .homeDock{grid-column:2;grid-row:2}
+  body.gameHome .homeBrandStrip{grid-column:2;grid-row:3}
+  body.gameHome .homeBigCards{grid-template-columns:1fr;gap:8px}
+  body.gameHome .homeBigCard{flex-direction:row;justify-content:flex-start;gap:12px;padding:10px 14px}
+  body.gameHome .homeBigCard small{margin-left:auto}
+  body.gameHome .homeHeroImg{max-height:100%}
+  body.gameHome .homeGuard .towerMonster{height:clamp(120px,28vh,300px);max-width:300px}
+}
+/* §62 補:依場景實際高度收東西(裝備小標籤、區域名),主角優先 */
+body.gameHome .card.homeScene{container-type:size}
+@container (max-height:360px){ .homeChips{display:none} }
+@container (max-height:250px){ .homeFloorTitle span{display:none} .homeFloorTitle b{font-size:1.3rem} }
+body.gameHome .homeStatHint{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:.85rem;padding:4px 6px 4px 10px}
+body.gameHome .homeStatHint button{margin:0;min-height:34px;padding:4px 10px;font-size:.85rem}
+body.gameHome .homePanel>button:not(.homeGo):not(.homeBigCard){margin:0 0 8px;min-height:38px;padding:6px 10px;font-size:.88rem;width:100%}
+.homeHuntBtn + .homeBagBtn small{display:none}
+
+/* ---------- 2026-12-03 §63 戰鬥血條(主角左下、魔王頭上,白色殘影) ---------- */
+.battleScene{position:relative}
+.hpBar{position:relative;height:9px;border-radius:6px;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.25);overflow:hidden}
+.hpBar i{position:absolute;left:0;top:0;bottom:0;border-radius:6px}
+.hpBar .hpGhost{background:#fff6d8;transition:width .55s ease-out .25s}
+.hpBar .hpFill{transition:width .18s ease-out}
+.hpBar .hpFill.hero{background:linear-gradient(90deg,#33c46b,#8ff0a8)}
+.hpBar .hpFill.boss{background:linear-gradient(90deg,#d8344a,#ff7a6a)}
+.heroHpBox{position:absolute;left:8px;bottom:8px;z-index:3;width:min(44%,170px);padding:4px 7px 5px;border-radius:10px;background:rgba(10,9,26,.72);border:1px solid rgba(255,255,255,.18);font-size:.75rem;line-height:1.2}
+.heroHpBox .hpLbl b{font-size:.9rem;color:#9ff0b4}
+.heroHpBox .hpLives{position:absolute;right:7px;top:3px;font-size:.72rem;color:#ffb3c0;display:inline-flex;align-items:center;gap:2px}
+.heroHpBox .hpLives .towerSymbol{width:13px;height:13px}
+.heroHpBox .hpBar{margin-top:3px}
+.heroHpBox.low{border-color:#ff5a6e;box-shadow:0 0 10px rgba(255,90,110,.6)}
+.heroHpBox.low .hpFill.hero{background:linear-gradient(90deg,#e0442f,#ffb04a)}
+.bossHpTop{position:absolute;right:8px;top:8px;z-index:3;width:min(52%,240px);padding:4px 7px 5px;border-radius:10px;background:rgba(10,9,26,.72);border:1px solid rgba(255,120,120,.35);font-size:.75rem}
+.bossHpTop .bossHpName{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:700;display:flex;align-items:center;gap:4px}
+.bossHpTop .bossHpName .towerSymbol{width:14px;height:14px}
+.bossHpTop .hpBar{height:11px;margin-top:3px}
+.bossHpTop .hpNum{position:absolute;right:8px;top:4px;font-size:.72rem;color:#ffd0d0}
+.sumChalSkip{display:block;width:100%;margin:12px 0 0;padding:8px;background:none;border:1px dashed rgba(255,255,255,.3);color:#c9bfe6;font-size:.85rem;border-radius:10px}
+@media (prefers-reduced-motion: reduce){.hpBar .hpGhost,.hpBar .hpFill{transition:none}}
+
+/* ---------- 2026-12-03 §64 開始畫面一頁塞滿(不上下捲) ---------- */
+.tcNewRow{display:none}
+.tcHowSolo{display:none}
+.tcBrand{display:none}
+body.gameLogin{height:100vh;height:100dvh;overflow:hidden;padding:8px 10px calc(6px + env(safe-area-inset-bottom));display:flex;flex-direction:column}
+body.gameLogin .towerBar{flex:none;width:100%;margin:-8px auto 6px;position:static}
+body.gameLogin #app{flex:1 1 auto;min-height:0;width:100%;max-width:760px;margin:0 auto;display:flex;flex-direction:column}
+body.gameLogin .loginGrid{flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
+body.gameLogin .loginMain.towerCover{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;margin:0}
+body.gameLogin .towerCover .tcInner{flex:1 1 auto;min-height:0;width:100%;padding:clamp(8px,2.2vh,26px) 16px 8px;justify-content:flex-start}
+body.gameLogin .towerCover h1.tcTitle{font-size:clamp(36px,min(13vw,8vh),68px);margin:clamp(2px,1vh,10px) 0 2px}
+body.gameLogin .towerCover .tcTag{font-size:clamp(12px,1.9vh,15px);line-height:1.45}
+body.gameLogin .towerCover .tcStage{flex:1 1 auto;min-height:70px;height:auto;max-height:300px}
+body.gameLogin .towerCover .tcHero{max-height:100%;width:auto}
+body.gameLogin .towerCover .tcC{height:100%;width:auto;max-width:52%}
+body.gameLogin .towerCover .tcL,body.gameLogin .towerCover .tcR{height:72%;width:auto;max-width:34%}
+body.gameLogin .towerCover .tcSlots{flex:0 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;margin-top:8px;scrollbar-width:thin}
+body.gameLogin .towerCover .tcSlotsH{margin-bottom:6px}
+body.gameLogin .towerCover button.tcSlot{min-height:62px;padding:8px 12px;margin-bottom:8px}
+body.gameLogin .tcNewRow{display:flex;gap:8px;width:100%;flex:none;margin-top:2px}
+body.gameLogin .tcHowSolo{display:block;flex:none}
+.towerCover button.tcNewBtn{flex:1 1 auto;margin:0;min-height:46px;padding:8px 14px;border-radius:12px;border:1px solid rgba(242,200,121,.55);background:rgba(13,20,38,.82);color:#f2c879;font-weight:800;font-size:1rem;cursor:pointer}
+.towerCover button.tcNewBtn.tcHowBtn{flex:0 0 auto;color:#c5d3e6;border-color:#3f5680}
+body.gameLogin .tcHowSolo{margin:10px auto 0}
+body.gameLogin .tcBrand{display:block;flex:none;margin:6px 0 0;color:#8ea2bf}
+body.gameLogin .tcNewSheet:not(.homeSheet){flex:none;width:100%}
+body.gameLogin .tcNewSheet.homeSheet{background:#101a30;color:#eef3f6;border:1px solid #3f5680;border-bottom:0}
+body.gameLogin .tcNewSheet.homeSheet .homeSheetHead{background:#101a30;border-color:#3f5680}
+body.gameLogin .tcNewSheet.homeSheet button.tcGo{margin-top:6px}
+body.gameLogin .loginHowSheet .loginHowH{display:none}
+@media (max-height:700px){
+  body.gameLogin .towerCover .tcKicker{display:none}
+  body.gameLogin .towerCover button.tcSlot{min-height:54px;padding:6px 10px}
+  body.gameLogin .towerCover .tcSlot img,body.gameLogin .towerCover .tcSlotEmpty{flex-basis:42px;width:42px;height:42px}
+  body.gameLogin .loginMain.towerCover button.tcGo{min-height:50px;padding:10px 16px}
+}
+@media (max-height:600px){ body.gameLogin .towerCover .tcTag{display:none} }
+@media (min-width:900px){ body.gameLogin #app{max-width:760px} body.gameLogin .towerBar{max-width:760px} }
+body.gameLogin .loginMain.towerCover{width:100%}
+/* 2026-12-03 §64 修正:開始畫面主角圖被 max-width 夾住寬度、高度又固定,真機上被左右壓扁;改成等比縮放、腳底對齊 */
+body.gameLogin .towerCover .tcHero{object-fit:contain;object-position:center bottom}
+body.gameLogin .towerCover .tcC{width:52%;height:100%;max-width:none}
+body.gameLogin .towerCover .tcL,body.gameLogin .towerCover .tcR{width:34%;height:72%;max-width:none}
+/* 所有立繪類圖片一律等比,不讓任何固定寬高把人物拉扁 */
+img.sceneHero,img.homeHeroImg,.tcSlot img,img.towerMonster{object-fit:contain}
+/* 進層畫面:主角＋VS＋怪物加起來比手機寬,怪物被切掉;改成兩邊按比例分寬、圖等比縮 */
+.gateStage{gap:4px}
+.gateHero{flex:0 1 46%;min-width:0}
+.gateHero .sceneHero{width:auto;max-width:100%;height:auto;max-height:170px;object-fit:contain;object-position:left bottom;display:block}
+.gateVs{flex:none}
+.gateGuard{flex:0 1 42%;min-width:0}
+.gateGuard .towerMonster{width:100%;max-width:180px;height:auto;aspect-ratio:1/1}
+@media(min-width:601px){.gateHero .sceneHero{max-height:220px}.gateGuard .towerMonster{max-width:220px}}
+/* 開始畫面高螢幕:主角區跟著長高,不要下面空一大塊 */
+body.gameLogin .towerCover .tcStage{max-height:min(460px,46vh)}
+body.gameLogin .towerCover .tcInner{justify-content:space-between}
+img.homeBigIcon,img.toolbarArt{object-fit:contain}
+/* ---------- 2026-12-03 §65 攻城節奏:魔王護盾與每波速覽 ---------- */
+.siegeShields{position:absolute;top:8px;right:8px;z-index:5;display:flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:rgba(10,12,30,.78);border:1px solid rgba(242,196,109,.5);font-size:.8rem;color:#f2dca5}
+.siegeShields span{max-width:9em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.siegeShields b{display:flex;gap:3px}
+.siegeShields i{display:block;width:13px;height:15px;clip-path:polygon(50% 0,100% 18%,92% 70%,50% 100%,8% 70%,0 18%);background:linear-gradient(#9fd8ff,#3b7fd6);box-shadow:0 0 6px #6fc3ff}
+.siegeShields i.off{background:#2a2f48;box-shadow:none;opacity:.6}
+.siegeShields.broke i.off:first-of-type,.siegeShields.broke i.on+i.off{animation:siegeCrack .6s ease-out}
+@keyframes siegeCrack{0%{transform:scale(1.6);background:#fff;opacity:1}100%{transform:scale(1);opacity:.6}}
+.siegeGlance .siegeGlanceHead{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.siegeGlance .siegeGlanceHead b{font-size:1.15rem}
+.siegeGlance .siegeShields{position:static}
+.siegeWords{list-style:none;margin:8px 0 14px;padding:0;display:grid;gap:8px}
+.siegeWords li{display:flex;align-items:center;gap:12px;padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid var(--line2,#33395a)}
+.siegeWords li b{font-size:1.3rem;min-width:6.5em}
+.siegeWords li span{color:var(--sub,#c5d3e6);font-size:1.05rem}
+.siegeWords .siegeSay{margin:0;min-height:40px;min-width:40px;padding:4px 8px;border-radius:10px}
+@media (prefers-reduced-motion:reduce){.siegeShields.broke i{animation:none}}
+
+/* ---------- 2026-12-03 §66 試玩修正:破盾演出、飄字位置、大招時選項調暗 ---------- */
+.siegeBreakFx{position:absolute;left:50%;top:50%;z-index:20;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 18px;border-radius:16px;background:rgba(8,10,28,.82);border:1.5px solid #9fd8ff;box-shadow:0 0 30px rgba(111,195,255,.55);color:#eaf6ff;text-align:center;pointer-events:none;animation:siegeBreakPop 1.1s ease-out both;min-width:180px}
+.siegeBreakFx b{font-size:1.5rem;letter-spacing:.08em;color:#bfe7ff;text-shadow:0 0 12px #6fc3ff}
+.siegeBreakFx span{font:900 .95rem/1 "Cinzel",Georgia,serif;color:#f2c879}
+.siegeBreakFx em{font-style:normal;font-size:.9rem;color:#ffb4a8}
+.siegeBossBar{position:relative;width:160px;height:10px;border-radius:9px;background:#1a1f38;overflow:hidden;margin:4px 0}
+.siegeBossBar i{position:absolute;left:0;top:0;bottom:0;border-radius:9px}
+.siegeBossBar i.ghost{background:#ffd27a;animation:siegeGhost 1s .25s ease-out forwards}
+.siegeBossBar i.fill{background:linear-gradient(90deg,#ff5a5a,#ff9b5a)}
+@keyframes siegeGhost{to{width:0;opacity:0}}
+@keyframes siegeBreakPop{0%{transform:translate(-50%,-50%) scale(.6);opacity:0}15%{transform:translate(-50%,-50%) scale(1.12);opacity:1}30%{transform:translate(-50%,-50%) scale(1)}85%{opacity:1}100%{opacity:0}}
+.battleScene.siegeShake{animation:siegeShake .45s ease-out}
+@keyframes siegeShake{0%,100%{transform:none}20%{transform:translate(-6px,2px)}40%{transform:translate(5px,-2px)}60%{transform:translate(-3px,1px)}80%{transform:translate(2px,0)}}
+body.ultPlaying .choices,body.ultPlaying #choiceBox,body.ultPlaying #spellInput,body.ultPlaying #spellInput~button,body.ultPlaying .summonDock{opacity:.15;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.siegeBreakFx{animation:none}.battleScene.siegeShake{animation:none}.siegeBossBar i.ghost{animation:none;width:0}}
+.siegeBreakFx small{font-size:.8rem;color:#ffe6a8;opacity:.95}
+
+/* ---------- 2026-12-03 §68 結算畫面(評分＋經驗條＋三選一);樣式由 GPT(gpt-6.2-sol)起稿 ---------- */
+/*
+ * 勝利結算樣式，請載入於 tower-art.css 之後。
+ * 新結構：.vxGrade、.g-S、.g-A、.g-B、.vxStamp、.vxGradeText、.vxTitle、
+ * .vxChips、.vxChip、.vxIncome、.vxExp、.vxExpLabel、.vxExpBar、.vxExpFill、
+ * .vxLvUp、.vxBoonsTitle、.vxBoons、.vxBoon、.sel、.vxMore、.vxFoot、.vxSkip。
+ * 沿用場景：.card、.victoryScene、.victoryPanel、.victoryTitle、.towerSymbol、
+ * .victoryChest、.chestBox、.chestFallback、.lootBadge。
+ */
+
+/* 勝利場景與結算面板沿用 #app，預留固定按鈕列與安全區。 */
+#app:has(.vxGrade, .vxFoot) {
+  box-sizing: border-box;
+  max-inline-size: 520px;
+  margin-inline: auto;
+}
+
+#app:has(.vxFoot) {
+  padding-block-end: calc(64px + env(safe-area-inset-bottom, 0px));
+}
+
+#app:has(.vxGrade, .vxFoot) .card.victoryPanel {
+  margin-block-end: 0;
+  padding: 12px;
+}
+
+.vxGrade,
+.vxIncome,
+.vxExp,
+.vxBoonsTitle,
+.vxBoons,
+.vxMore,
+.vxFoot {
+  font-family: "Cinzel", "Noto Serif TC", "TowerSerif", Georgia, serif;
+}
+
+.vxGrade {
+  --vx-grade-light: #f6d58c;
+  --vx-grade-line: #b48c49;
+  --vx-grade-halo: rgb(242 196 109 / 26%);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 10px;
+  border: 1px solid var(--vx-grade-line);
+  border-radius: 14px;
+  background: radial-gradient(ellipse at 0 50%, var(--vx-grade-halo), transparent 65%), #10122a;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 9%);
+}
+
+.vxGrade.g-S {
+  --vx-grade-halo: rgb(242 196 109 / 32%);
+}
+
+.vxGrade.g-A {
+  --vx-grade-light: #d9e4f2;
+  --vx-grade-line: #829cc6;
+  --vx-grade-halo: rgb(147 181 231 / 27%);
+}
+
+.vxGrade.g-B {
+  --vx-grade-light: #ffd2ac;
+  --vx-grade-line: #a97759;
+  --vx-grade-halo: rgb(207 137 93 / 26%);
+}
+
+.vxStamp {
+  flex: 0 0 72px;
+  inline-size: 72px;
+  block-size: 72px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 8px var(--vx-grade-halo));
+  animation: vxStampEnter .4s ease-out 1s both;
+}
+
+.vxGradeText {
+  flex: 1;
+  min-inline-size: 0;
+}
+
+.vxTitle {
+  display: block;
+  color: var(--vx-grade-light);
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+  text-shadow: 0 2px 6px #0a091a, 0 0 12px var(--vx-grade-halo);
+}
+
+.vxChips {
+  display: flex;
+  gap: 5px;
+  margin-block-start: 5px;
+}
+
+.vxChip {
+  min-inline-size: 0;
+  overflow: hidden;
+  padding: 2px 7px;
+  border: 1px solid var(--vx-grade-line);
+  border-radius: 20px;
+  background: #15122c;
+  color: var(--vx-grade-light);
+  font-size: 12px;
+  line-height: 1.3;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.vxIncome {
+  margin: 7px 0;
+  overflow: hidden;
+  color: #e8e2ff;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.vxIncome b {
+  color: #f6d58c;
+}
+
+.vxExp {
+  padding: 7px 10px 9px;
+  border: 1px solid #554870;
+  border-radius: 12px;
+  background: #10122a;
+  color: #d9e4f2;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.vxExpLabel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 8px;
+  margin-block-end: 5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.vxExpBar {
+  block-size: 9px;
+  overflow: hidden;
+  border: 1px solid #5a4f96;
+  border-radius: 20px;
+  background: #0a091a;
+  box-shadow: inset 0 1px 4px rgb(0 0 0 / 65%);
+}
+
+.vxExpFill {
+  display: block;
+  /* --from 與 --to 接受百分比，可設在經驗區或填色元素。 */
+  width: var(--to, 0%);
+  max-width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #d9a043, #f6d58c 75%, #fff3c4);
+  box-shadow: 0 0 8px rgb(242 196 109 / 65%);
+  animation: vxExpGrow .8s ease-out 1.4s both;
+}
+
+.vxLvUp {
+  color: #f6d58c;
+  font-weight: 900;
+  text-shadow: 0 0 8px rgb(242 196 109 / 52%);
+  animation: vxLevelFlash .75s ease-in-out 2.2s both;
+}
+
+.vxBoonsTitle {
+  margin: 9px 0 6px;
+  color: #f6d58c;
+  font-size: 15px;
+  font-weight: 900;
+  line-height: 1.35;
+  text-align: center;
+  text-shadow: 0 0 10px rgb(242 196 109 / 28%);
+}
+
+.vxBoons {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 118px));
+  justify-content: center;
+  gap: clamp(5px, 2vw, 10px);
+}
+
+button.vxBoon {
+  --vx-boon-delay: 2.2s;
+  box-sizing: border-box;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 3px;
+  inline-size: 100%;
+  min-inline-size: 0;
+  block-size: 110px;
+  min-block-size: 0;
+  margin: 0;
+  padding: 4px 3px;
+  border: 1px solid #8170a5;
+  border-radius: 14px;
+  background: radial-gradient(ellipse at 50% 20%, #38315a, transparent 75%), linear-gradient(#26214a, #15122c);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 10%), 0 3px 6px rgb(0 0 0 / 25%);
+  color: #f1ebff;
+  font: inherit;
+  text-align: center;
+  cursor: pointer;
+  animation: vxBoonEnter .42s ease-out var(--vx-boon-delay) both;
+}
+
+button.vxBoon:nth-child(2) {
+  --vx-boon-delay: 2.35s;
+}
+
+button.vxBoon:nth-child(3) {
+  --vx-boon-delay: 2.5s;
+}
+
+.vxBoon img {
+  inline-size: 48px;
+  block-size: 48px;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 5px rgb(0 0 0 / 48%));
+}
+
+.vxBoon b,
+.vxBoon small {
+  display: block;
+  max-inline-size: 100%;
+  overflow-wrap: anywhere;
+  line-height: 1.2;
+}
+
+.vxBoon b {
+  font-size: 13px;
+}
+
+.vxBoon small {
+  color: #d9e4f2;
+  font-size: 12px;
+}
+
+button.vxBoon:hover {
+  border-color: #f2c46d;
+}
+
+button.vxBoon.sel {
+  border-color: #f6d58c;
+  background: radial-gradient(ellipse at 50% 10%, rgb(242 196 109 / 22%), transparent 75%), linear-gradient(#26214a, #15122c);
+  box-shadow: inset 0 0 0 1px rgb(246 213 140 / 28%), 0 0 7px rgb(242 196 109 / 36%);
+  animation:
+    vxBoonEnter .42s ease-out var(--vx-boon-delay) both,
+    vxBoonBreathe 1.8s ease-in-out calc(var(--vx-boon-delay) + .42s) infinite;
+}
+
+.vxBoon.sel small {
+  color: #f6d58c;
+}
+
+.vxMore {
+  margin-block-start: 8px;
+  border: 1px solid #554870;
+  border-radius: 12px;
+  background: #10122a;
+  color: #e8e2ff;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.vxMore > summary {
+  box-sizing: border-box;
+  min-block-size: 36px;
+  padding: 8px 10px;
+  border-radius: inherit;
+  color: #f6d58c;
+  font-weight: 700;
+  list-style: none;
+  cursor: pointer;
+}
+
+/* 箭頭沿用 summary 內的 ▸ 字元，展開時以金線標出內容起點。 */
+.vxMore > summary::-webkit-details-marker {
+  display: none;
+}
+
+.vxMore[open] > summary {
+  border-block-end: 1px solid #554870;
+  border-end-start-radius: 0;
+  border-end-end-radius: 0;
+}
+
+.vxMore[open] > :not(summary) {
+  margin: 0;
+  padding: 6px 10px;
+  overflow-wrap: anywhere;
+}
+
+.vxMore[open]::details-content {
+  max-block-size: min(140px, 17dvh);
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+}
+
+.vxFoot {
+  box-sizing: border-box;
+  position: fixed;
+  z-index: 20;
+  inset-inline: 0;
+  inset-block-end: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  inline-size: min(520px, calc(100% - 20px));
+  block-size: calc(56px + env(safe-area-inset-bottom, 0px));
+  margin-inline: auto;
+  padding: 5px 8px calc(7px + env(safe-area-inset-bottom, 0px));
+  border: 1px solid rgb(242 196 109 / 55%);
+  border-block-end: 0;
+  border-radius: 14px 14px 0 0;
+  background: linear-gradient(#26214a, #10122a);
+  box-shadow: 0 -5px 16px rgb(10 9 26 / 56%);
+}
+
+.vxFoot > :is(button, a) {
+  box-sizing: border-box;
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-inline-size: 0;
+  inline-size: auto;
+  min-block-size: 0;
+  block-size: 100%;
+  margin: 0;
+  padding: 0 8px;
+  border: 1px solid #fff3c4;
+  border-radius: 10px;
+  background: linear-gradient(#f6d58c, #d9a043);
+  box-shadow: 0 2px 0 #8a5a17;
+  color: #3a2306;
+  font: 900 16px/1.2 "Cinzel", "Noto Serif TC", "TowerSerif", Georgia, serif;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.vxFoot > :is(button, a):hover {
+  background: linear-gradient(#fff3c4, #e2ae52);
+}
+
+.vxFoot > button:disabled {
+  opacity: .6;
+  cursor: default;
+}
+
+.vxFoot > :is(button, a):focus-visible,
+button.vxBoon:focus-visible,
+.vxMore > summary:focus-visible {
+  outline: 2px solid #fff3c4;
+  outline-offset: 2px;
+}
+
+@keyframes vxStampEnter {
+  from { transform: scale(1.6); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes vxExpGrow {
+  from { width: var(--from, 0%); }
+  to { width: var(--to, 0%); }
+}
+
+@keyframes vxLevelFlash {
+  from { opacity: 0; }
+  40% {
+    opacity: 1;
+    text-shadow: 0 0 5px #fff3c4, 0 0 16px #f2c46d;
+  }
+  to { opacity: 1; }
+}
+
+@keyframes vxBoonEnter {
+  from { visibility: hidden; opacity: 0; transform: perspective(480px) rotateY(-78deg); }
+  to { visibility: visible; opacity: 1; transform: perspective(480px) rotateY(0); }
+}
+
+@keyframes vxBoonBreathe {
+  0%, 100% {
+    box-shadow: inset 0 0 0 1px rgb(246 213 140 / 28%), 0 0 7px rgb(242 196 109 / 36%);
+  }
+  50% {
+    box-shadow: inset 0 0 0 1px rgb(246 213 140 / 55%), 0 0 12px rgb(242 196 109 / 68%);
+  }
+}
+
+/* 矮螢幕優先保留操作區，長版手機維持原本的寶箱尺寸。 */
+@media (max-height: 700px) {
+  #app:has(.vxGrade, .vxFoot) .card.victoryScene,
+  #app:has(.vxGrade, .vxFoot) .card.victoryPanel {
+    padding: 8px;
+  }
+
+  #app:has(.vxGrade, .vxFoot) .victoryTitle {
+    font-size: 22px;
+  }
+
+  #app:has(.vxGrade, .vxFoot) .victoryTitle .towerSymbol {
+    inline-size: 27px;
+    block-size: 27px;
+  }
+
+  #app:has(.vxGrade, .vxFoot) .victoryChest {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 4px 0 0;
+  }
+
+  #app:has(.vxGrade, .vxFoot) .victoryScene .chestBox {
+    inline-size: clamp(90px, 17vh, 120px);
+    block-size: clamp(90px, 17vh, 120px);
+    margin: 0;
+  }
+
+  #app:has(.vxGrade, .vxFoot) .victoryScene .chestFallback {
+    max-inline-size: 100%;
+    max-block-size: 100%;
+    object-fit: contain;
+  }
+
+  #app:has(.vxGrade, .vxFoot) .victoryScene .lootBadge {
+    margin: 0;
+    padding-inline: 9px;
+  }
+
+  .vxGrade {
+    padding-block: 4px;
+  }
+
+  .vxIncome {
+    margin-block: 5px;
+  }
+
+  .vxMore {
+    margin-block-start: 6px;
+  }
+}
+
+@media (max-width: 389px), (max-height: 700px) {
+  button.vxBoon {
+    block-size: 90px;
+  }
+
+  .vxChip ~ .vxChip {
+    display: none;
+  }
+}
+
+/* 停用動態時保留印章、升級字、卡片與選取框，經驗條顯示最終進度。 */
+body.vxSkip :is(.vxStamp, .vxExpFill, .vxLvUp, button.vxBoon) {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vxStamp,
+  .vxExpFill,
+  .vxLvUp,
+  button.vxBoon,
+  button.vxBoon.sel {
+    animation: none;
+  }
+}
+
+/* ===== §71 連擊爆氣＋大招倍率格＋大招進階提示(GPT 草稿 fx71.css 改寫:用 data-od-class 取代 :has,不改舞台既有 overflow) ===== */
+.battleScene{--od-color:#c77dff}
+.battleScene[data-od-class="assassin"]{--od-color:#c77dff}
+.battleScene[data-od-class="sniper"]{--od-color:#68c987}
+.battleScene[data-od-class="guardian"]{--od-color:#ff6875}
+.battleScene[data-od-class="elementalist"]{--od-color:#59baff}
+/* GPT 審查:主角節點有攻擊位移動畫,爆氣只加靜態光暈(filter)、不設 animation,免得蓋掉出手動作;呼吸感交給底部光粒 */
+body.overdrive:not(.ultPlaying) .battleScene #sceneHero{filter:drop-shadow(0 0 5px var(--od-color)) drop-shadow(0 0 15px var(--od-color))}
+body.overdrive .battleScene::after{content:"";position:absolute;z-index:2;left:0;right:0;bottom:0;height:66%;pointer-events:none;opacity:.7;
+  background:radial-gradient(circle,rgba(255,255,255,.95) 0 1px,transparent 2px) 12% 100%/37px 46px,
+    radial-gradient(circle,var(--od-color) 0 1.5px,transparent 3px) 48% 100%/53px 61px,
+    radial-gradient(circle,rgba(255,232,171,.9) 0 1px,transparent 2px) 82% 100%/43px 55px;
+  -webkit-mask-image:linear-gradient(to top,#000,transparent 94%);mask-image:linear-gradient(to top,#000,transparent 94%);
+  animation:odEmbers 2.2s linear infinite}
+.odTag{position:absolute;z-index:12;bottom:6px;left:50%;transform:translateX(-50%);padding:4px 10px;border:1px solid var(--od-color);border-radius:999px;
+  background:rgba(20,14,40,.86);color:#fff2c4;font:800 12px/1.15 system-ui,"Noto Sans TC",sans-serif;letter-spacing:.04em;
+  text-shadow:0 0 8px var(--od-color);box-shadow:0 0 12px var(--od-color);pointer-events:none;white-space:nowrap}
+.odTag::before{content:"⚡ 爆氣 ×"}.odTag::after{content:attr(data-count)}
+@keyframes odEmbers{from{background-position:12% 100%,48% 100%,82% 100%}to{background-position:12% 0%,48% -18%,82% -8%}}
+/* 大招按鈕:兩行(招式名/倍率格),長名稱可折行 */
+.summonDock{flex-wrap:wrap}
+.summonBtn.ult{display:flex;flex-direction:column;align-items:center;gap:3px;min-height:44px;white-space:normal;line-height:1.2}
+.summonBtn.ult .ultName{font-weight:900}
+.summonBtn.ult .ultCharge{display:flex;align-items:center;gap:6px}
+.summonBtn.ult .ultCharge small{font-size:11px;font-weight:800;opacity:.95}
+.summonDock .ultPips{display:flex;gap:3px}
+.summonDock .ultPips i{display:block;width:12px;height:9px;border:1px solid #5a3c18;border-radius:3px;background:#6b4fa0;box-shadow:inset 0 1px 2px rgba(0,0,0,.45)}
+.summonDock .ultPips i.on{background:linear-gradient(180deg,#fff0ae,#e7a93c);border-color:#f2c46d;box-shadow:0 0 7px rgba(242,196,109,.7)}
+.summonDock .ultPips.full i{animation:ultPipsFull 1.25s ease-in-out infinite alternate}
+@keyframes ultPipsFull{to{filter:brightness(1.3);box-shadow:0 0 14px rgba(255,220,120,1)}}
+/* 結算畫面:大招進階 */
+.vxTierUp{display:flex;align-items:center;gap:10px;margin:8px 0;padding:8px 12px;border-radius:14px;background:linear-gradient(90deg,rgba(120,70,190,.45),rgba(242,196,109,.25));border:1px solid rgba(242,196,109,.6);color:#fff3c4}
+.vxTierUp img{width:46px;height:46px;flex:none;filter:drop-shadow(0 0 8px rgba(242,196,109,.8))}
+@media(prefers-reduced-motion:reduce){body.overdrive .battleScene::after,.summonDock .ultPips.full i{animation:none!important}}
+
+/* ===== §72 新畫面元件(GPT gpt-6.2-sol 樣式稿,2026-12-04)===== */
+/* §72 新畫面元件。接在 tower-art.css 與 battle-fx.css 之後。 */
+
+.vxHighlight,
+.nextGoal,
+.recordCard,
+.honorCert,
+.reviewChoice,
+.weaponCompare {
+  box-sizing: border-box;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  overflow-wrap: anywhere;
+}
+
+.vxHighlight,
+.nextGoal,
+.recordCard,
+.reviewChoice,
+.weaponCompare {
+  color: var(--text);
+  line-height: 1.45;
+}
+
+#app:has(.vxHighlight, .nextGoal, .recordCard) .vxFoot {
+  padding-block-start: 4px;
+}
+
+.vxHighlight {
+  display: grid;
+  gap: 6px;
+  margin: 8px 0;
+  padding: 10px 12px;
+  list-style: none;
+  border: 1px solid #b48c49;
+  border-radius: 14px;
+  background: linear-gradient(150deg, #4a3a10, #26214a 72%);
+  box-shadow: inset 0 1px 0 rgb(255 243 196 / 15%);
+  animation: vxHighlightEnter 240ms ease-out both;
+}
+
+.vxHlItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-inline-size: 0;
+  color: #fff3c4;
+  font-weight: 700;
+}
+
+.vxHlItem + .vxHlItem {
+  padding-block-start: 6px;
+  border-block-start: 1px solid rgb(242 196 109 / 30%);
+}
+
+.vxHlItem > img {
+  flex: none;
+  inline-size: 24px;
+  block-size: 24px;
+  margin: 0;
+  object-fit: contain;
+}
+
+.vxHlItem > span {
+  min-inline-size: 0;
+}
+
+@keyframes vxHighlightEnter {
+  from { opacity: .7; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+body.vxSkip .vxHighlight,
+html.towerReduceMotion .vxHighlight {
+  animation: none;
+}
+
+.floorStamp {
+  box-sizing: border-box;
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  inline-size: 24px;
+  block-size: 24px;
+  border: 1px solid var(--stamp-edge, #b48c49);
+  border-radius: 6px;
+  background: var(--stamp-back, #4a3a10);
+  color: var(--stamp-ink, #f6d58c);
+  font: 900 14px/1 "Cinzel", "TowerSerif", Georgia, serif;
+}
+
+.floorStamp.S {
+  --stamp-ink: #f6d58c;
+  --stamp-edge: #b48c49;
+  --stamp-back: #4a3a10;
+}
+
+.floorStamp.A {
+  --stamp-ink: #d9e4f2;
+  --stamp-edge: #829cc6;
+  --stamp-back: #122a3a;
+}
+
+.floorStamp.B {
+  --stamp-ink: #ffd2ac;
+  --stamp-edge: #a97759;
+  --stamp-back: #3a1a12;
+}
+
+.floorStamp > img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  min-inline-size: 0;
+  min-block-size: 0;
+  object-fit: contain;
+}
+
+.towerClimb .mapZone .mapCell {
+  flex: 0 0 48px;
+  inline-size: 48px;
+  block-size: 48px;
+  margin: 0;
+  padding: 0;
+}
+
+.towerClimb button.mapCell {
+  color: var(--text);
+  font-family: inherit;
+}
+
+.towerClimb .mapCell:has(> .floorStamp) {
+  border-radius: 10px;
+}
+
+.towerClimb .mapCell > .floorStamp {
+  position: absolute;
+  inset-block-start: 1px;
+  inset-inline-end: 1px;
+  pointer-events: none;
+}
+
+.towerClimb .mapCell:has(> .floorStamp) > .mapFloorNum {
+  position: absolute;
+  inset-block-end: 4px;
+  inset-inline: 0;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.towerClimb .mapCell:has(> .floorStamp) > .mapIcon {
+  position: absolute;
+  inset-block-start: 6px;
+  inset-inline-start: 4px;
+}
+
+.towerClimb .mapCell:has(> .floorStamp) .mapIcon .towerSymbol {
+  display: block;
+  margin: 0;
+}
+
+.sCount {
+  display: inline-block;
+  max-inline-size: 100%;
+  padding: 4px 9px;
+  border: 1px solid #b48c49;
+  border-radius: 12px;
+  background: #26214a;
+  color: #f6d58c;
+  font-size: .85rem;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+button:has(> .redDot) {
+  position: relative;
+  min-block-size: 44px;
+  min-inline-size: 44px;
+}
+
+body.gameHome .homeDock .homeBagBtn:has(> .redDot) {
+  min-inline-size: 44px;
+  padding-inline-end: 20px;
+}
+
+body.gameHome .homeDock .homeBagBtn:has(> .redDot[data-count]:not([data-count=""]):not([data-count="0"])) {
+  padding-inline-end: 36px;
+}
+
+.navBtn:has(> .redDot[data-count]:not([data-count=""]):not([data-count="0"])) {
+  padding-block-start: 14px;
+}
+
+.redDot {
+  box-sizing: border-box;
+  position: absolute;
+  inset-block-start: 4px;
+  inset-inline-end: 4px;
+  display: grid;
+  place-items: center;
+  inline-size: 10px;
+  block-size: 10px;
+  border-radius: 10px;
+  background: #e5484d;
+  box-shadow: 0 0 0 2px #15122c;
+  pointer-events: none;
+}
+
+.redDot[data-count]:not([data-count=""]):not([data-count="0"]) {
+  inline-size: auto;
+  min-inline-size: 18px;
+  block-size: 18px;
+  padding-inline: 3px;
+  color: #15122c;
+  font: 800 11px/1 system-ui, "Microsoft JhengHei", sans-serif;
+  white-space: nowrap;
+}
+
+.redDot[data-count]:not([data-count=""]):not([data-count="0"])::before {
+  content: attr(data-count);
+}
+
+.redDot[data-count="0"] {
+  display: none;
+}
+
+.nextGoal {
+  display: grid;
+  gap: 6px;
+  margin: 8px 0;
+  padding: 8px 10px;
+  border: 1px solid #514966;
+  border-radius: 12px;
+  background: #201f32;
+}
+
+.ngText {
+  margin: 0;
+  color: var(--sub);
+  font-size: .87rem;
+}
+
+.ngText strong {
+  color: #f6d58c;
+}
+
+.ngBar {
+  block-size: 8px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #10122a;
+}
+
+.ngBar > i {
+  display: block;
+  inline-size: clamp(0%, var(--ng-progress, 0%), 100%);
+  block-size: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #d9a043, #f6d58c);
+}
+
+.recordCard,
+.honorCert {
+  inline-size: min(100%, 360px);
+  min-block-size: 400px;
+  align-content: center;
+  margin: 12px auto;
+  border-radius: 16px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.recordCard {
+  display: grid;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid #b48c49;
+  background: linear-gradient(155deg, #26214a, #15122c 72%);
+}
+
+.recordCard h2,
+.honorCert h2 {
+  margin: 0;
+  font: 900 1.4rem/1.25 "Cinzel", "Noto Serif TC", "TowerSerif", Georgia, serif;
+}
+
+.recordCard h2 {
+  color: #f6d58c;
+}
+
+.recordCard figure {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  margin: 0;
+  padding: 8px;
+  border-radius: 12px;
+  background: radial-gradient(ellipse at 50% 70%, #3a3460, #10122a 72%);
+}
+
+.recordCard figure > img {
+  display: block;
+  inline-size: min(100%, 144px);
+  block-size: 144px;
+  margin: 0;
+  object-fit: contain;
+}
+
+.recordCard figcaption {
+  padding-inline: 4px;
+  color: var(--text);
+  font-weight: 800;
+}
+
+.recordCard .floorStamp {
+  position: absolute;
+  inset-block-start: 8px;
+  inset-inline-end: 8px;
+  inline-size: 44px;
+  block-size: 44px;
+  font-size: 24px;
+}
+
+.recordCard dl,
+.honorCert dl {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+}
+
+.recordCard dl {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.recordCard dl > div,
+.honorCert dl > div {
+  min-inline-size: 0;
+  padding: 6px 4px;
+  border-radius: 8px;
+}
+
+.recordCard dl > div {
+  border: 1px solid #514966;
+  background: #201f32;
+}
+
+.recordCard dt,
+.recordCard time {
+  color: var(--sub);
+  font-size: .82rem;
+}
+
+.recordCard dd,
+.honorCert dd {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.recordCard dd {
+  color: #fff3c4;
+}
+
+.honorCert {
+  display: grid;
+  gap: 12px;
+  padding: 16px 14px;
+  border: 4px double #a8701f;
+  background:
+    radial-gradient(ellipse at 50% 40%, #fff3c4 20%, transparent 75%),
+    linear-gradient(145deg, #f6d58c, #fff3c4 50%, #e7bd84);
+  box-shadow: inset 0 0 0 3px #f6d58c;
+  color: #3a2306;
+  line-height: 1.45;
+}
+
+.honorCert h2 {
+  color: inherit;
+}
+
+.honorCert header > p {
+  margin: 4px 0 0;
+  font-weight: 800;
+}
+
+.honorCert dl {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.honorCert dl > div {
+  border: 1px solid rgb(168 112 31 / 56%);
+  background: rgb(255 243 196 / 58%);
+}
+
+.honorCert dt,
+.honorCert time,
+.honorCert footer {
+  font-size: .85rem;
+}
+
+.honorCert footer {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  margin-block-start: 4px;
+  text-align: start;
+}
+
+.honorCert footer > i {
+  flex: 1 1 auto;
+  min-inline-size: 24px;
+  min-block-size: 1.2em;
+  border-block-end: 1px solid #a8701f;
+}
+
+.medalWall .medal {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.medalWall .medal > .medalDisc {
+  box-sizing: border-box;
+  inline-size: 56px;
+  block-size: 56px;
+  border-width: 0;
+}
+
+.medalWall .medal > .medalDisc > img {
+  display: block;
+  inline-size: 56px;
+  block-size: 56px;
+  margin: 0;
+  object-fit: contain;
+}
+
+.medalWall .medal.locked > .medalDisc {
+  filter: grayscale(1);
+  opacity: .72;
+}
+
+.medalWall .medal .tag {
+  margin: 3px 0 0;
+}
+
+.reviewChoice,
+.weaponCompare {
+  display: grid;
+  gap: 8px;
+  margin: 10px 0;
+  padding: 12px;
+  border: 1px solid #514966;
+  border-radius: 14px;
+  background: linear-gradient(155deg, #26214a, #15122c 72%);
+}
+
+.reviewChoice[hidden] {
+  display: none;
+}
+
+.reviewChoice h2,
+.weaponCompare h2 {
+  margin: 0;
+  color: #f6d58c;
+  font-size: 1.05rem;
+}
+
+.reviewChoice p,
+.weaponCompare p {
+  margin: 0;
+}
+
+.reviewChoice p {
+  color: var(--sub);
+}
+
+.reviewChoice > button {
+  inline-size: 100%;
+  min-inline-size: 44px;
+  min-block-size: 48px;
+  margin: 0;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font: inherit;
+  font-weight: 800;
+  white-space: normal;
+}
+
+.reviewChoice > button.primary {
+  border-color: #fff3c4;
+  background: linear-gradient(#f6d58c, #d9a043);
+  color: #3a2306;
+}
+
+.reviewChoice > button.primary:not(:disabled):hover {
+  background: #fff3c4;
+}
+
+.weaponCompare > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 20px minmax(0, 1fr);
+  align-items: stretch;
+  gap: 4px;
+}
+
+.weaponCompare section {
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  justify-items: center;
+  gap: 4px;
+  min-inline-size: 0;
+  padding: 8px 4px;
+  border: 1px solid #514966;
+  border-radius: 10px;
+  background: #10122a;
+  text-align: center;
+}
+
+.weaponCompare section > :is(h3, p) {
+  margin: 0;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+}
+
+.weaponCompare h3 {
+  color: var(--sub);
+  font-size: .82rem;
+}
+
+.weaponCompare section > img {
+  inline-size: min(100%, 56px);
+  block-size: 56px;
+  object-fit: contain;
+}
+
+.weaponCompare section > p {
+  grid-row: 3;
+}
+
+.weaponCompare section > strong {
+  grid-row: 4;
+  align-self: end;
+  font-size: 1.2rem;
+}
+
+.weaponCompare > div > span {
+  align-self: center;
+  color: #f6d58c;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+.weaponCompare > p {
+  text-align: center;
+  font-size: .85rem;
+}
+
+.weaponCompare > p > strong {
+  color: var(--sub);
+}
+
+.weaponCompare[data-trend="up"] > p > strong {
+  color: var(--good);
+}
+
+.weaponCompare[data-trend="down"] > p > strong {
+  color: var(--bad);
+}
+
+.weaponCompare :is(strong, p) {
+  font-variant-numeric: tabular-nums;
+}
+
+.shopDetail:has(> .weaponCompare) > .weapon button {
+  min-inline-size: 44px;
+  min-block-size: 44px;
+  max-inline-size: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vxHighlight {
+    animation: none;
+  }
+}
+
+.timeUpMsg{margin:2px 0 4px;color:#9ee6b0;font-weight:700;text-align:center}
+
+/* ---------- §72-C 升級感:神話武器框、紅點、換裝比較、下一個目標、職業練等 ---------- */
+.wTile.rar-4{border-color:#e8c56a;background:linear-gradient(160deg,#3a1f5e,#6b3fa0 55%,#c99a3c);box-shadow:0 0 0 1px #2a1240,0 0 12px rgba(200,140,255,.55)}
+.wTile.rar-4.sel{outline:3px solid #fff1b8;outline-offset:1px}
+.homeChip,.navBtn,.homeBagBtn{position:relative}
+.redDot{position:absolute;top:3px;right:3px;width:8px;height:8px;border-radius:50%;background:#ff3b4a;border:2px solid #2a1630;box-sizing:content-box;pointer-events:none}
+.weaponCompare{margin:8px 0;padding:8px 10px;border-radius:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14)}
+.weaponCompare .wcNums b{font-size:1.15em}
+.weaponCompare.up{border-color:#6fd08c}.weaponCompare.down{border-color:#ff8a7a}
+.weaponCompare .wcReach{color:#ffd98a}
+.gearFirst{color:#ffd98a;font-weight:700}
+.nextGoal{margin:10px 0;padding:8px 10px;border-radius:10px;background:rgba(20,14,40,.55);border:1px solid rgba(242,196,109,.45)}
+.nextGoal .ngText{font-weight:700;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.nextGoal .ngBar{height:6px;margin-top:6px;border-radius:3px;background:rgba(255,255,255,.15);overflow:hidden}
+.nextGoal .ngBar>i{display:block;height:100%;background:linear-gradient(90deg,#f2c46d,#ffe9a8)}
+.jobTrain{margin:8px 0}.jobTrain .jobUp{font-weight:800;color:#ffe08a}
+.newPets{border-color:#6fd08c}
+
+/* ---------- §72-E 絕招頁 ---------- */
+.ultTabs{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.ultTab{min-height:44px;flex:1 1 0}
+.ultTab.sel{background:linear-gradient(180deg,#f2c46d,#c9902e);color:#2a1630;font-weight:800}
+.battleScene.ultPreview{height:200px;min-height:200px;position:relative;margin:6px 0 10px}
+.ultPrevTag{position:absolute;top:6px;left:50%;transform:translateX(-50%);z-index:9;padding:2px 10px;border-radius:999px;background:rgba(20,14,40,.8);color:#ffe9a8;font-size:12px;font-weight:800;pointer-events:none}
+.ultCards{display:grid;grid-template-columns:1fr;gap:8px}
+@media(min-width:640px){.ultCards{grid-template-columns:repeat(3,1fr)}}
+.ultCard{display:flex;align-items:center;gap:10px;padding:10px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14)}
+@media(min-width:640px){.ultCard{flex-direction:column;text-align:center}}
+.ultCard.eq{border-color:#f2c46d;box-shadow:0 0 12px rgba(242,196,109,.45)}
+.ultCard.locked .ultIcon{filter:grayscale(1) brightness(.6)}
+.ultIcon{width:56px;height:56px;flex:none;object-fit:contain}
+.ultInfo{flex:1;min-width:0}.ultInfo small{display:block;opacity:.7}
+.ultState{margin-top:4px}
+.ultEquipBtn,.ultPrevBtn{min-height:44px;min-width:44px}
+.ultShield{margin-left:6px;padding:1px 6px;border-radius:8px;background:rgba(120,190,255,.25);color:#cfe8ff;font-weight:800;font-size:12px}
+/* 寵物進化(★3/★5 換造型)那一刻的閃光 */
+@keyframes petEvolveFlash{0%{transform:scale(.6);filter:brightness(3) drop-shadow(0 0 0 #fff)}40%{transform:scale(1.35);filter:brightness(2) drop-shadow(0 0 14px #ffd45a)}100%{transform:scale(1);filter:none}}
+.towerPet.petEvolveFlash{animation:petEvolveFlash 1.2s ease-out both}
+@media (prefers-reduced-motion:reduce){.towerPet.petEvolveFlash{animation:none}}
+/* §76 專屬禮物:隱藏版飛龍 */
+.giftIcon{width:22px;height:22px;object-fit:contain;vertical-align:-5px;margin-right:2px}
+.giftCompanion{display:flex;align-items:center;gap:10px;margin:8px 0;padding:8px 10px;border-radius:14px;background:linear-gradient(135deg,#fff6d8,#e3f3ff);border:2px solid #f2c94c;color:#3b2c06}
+.giftCompanion .sub{color:#5a4a20}
+.giftCompanionImg{width:72px;height:72px;object-fit:contain;flex:none;animation:giftFloat 3s ease-in-out infinite}
+@keyframes giftFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.ultCard.ultSpecial{border-color:#f2c94c;box-shadow:0 0 0 2px #f2c94c inset}
+@media (prefers-reduced-motion:reduce){.giftCompanionImg{animation:none}}
+
+/* §78-D 下一個目標直達按鈕(次要樣式,不搶「前往下一層」) */
+.nextGoal .ngGo{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;padding:6px 14px;border-radius:10px;background:rgba(242,196,109,.12);border:1px solid rgba(242,196,109,.55);color:#f6d68b;font-weight:700;white-space:normal;text-align:left}
+.nextGoal .ngNote{margin-top:4px;font-size:.85em;opacity:.85}
+.goalFocus{outline:2px solid #f2c46d;outline-offset:3px;border-radius:10px}
+
+/* §78-F 小手機(≤420px)魔王戰:技能列改成單排可左右滑,不再一排排往下推選項;右下夥伴縮小,少擋選項 */
+@media (max-width:420px){
+  .skillRow{display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:2px}
+  .skillRow::-webkit-scrollbar{display:none}
+  .skillRow>button{flex:0 0 auto;max-width:72vw;min-height:44px;margin:0;font-size:.86em;white-space:normal;text-align:left}
+  .petBattleRow .petBattleIcon{font-size:42px}
+  .petBattleRow.n2 .petBattleIcon{font-size:36px}
+  .petBattleRow.n3 .petBattleIcon{font-size:30px}
+}
