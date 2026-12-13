@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">苔蘚龜</title>
+  <defs>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="82%" y2="100%">
+      <stop offset="0" stop-color="#cee69b"/><stop offset=".38" stop-color="#739661"/><stop offset="1" stop-color="#344e4c"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop offset="0" stop-color="#537450" stop-opacity=".24"/><stop offset="1" stop-color="#537450" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="128" cy="128" r="124" fill="url(#aura)"/>
+  <ellipse cx="128" cy="219" rx="82" ry="10" fill="#100e20" opacity=".56"/><path d="M34 175a95 95 0 0 1 45-99m112 101a74 74 0 0 0 22-78" fill="none" stroke="#739661" stroke-width="3"/><g transform="translate(52 177) scale(0.67)"><path d="M-18 16q-11-33 41-39Q16 30-18 16Z" fill="#d7ebad" stroke="#18162b" stroke-width="2.2" fill-rule="evenodd"/></g>
+  <g transform="translate(3 4) scale(.98)"><g stroke-linejoin="round" stroke-linecap="round"><path d="M49 65 l2.56 4 -2.56 4 -2.56 -4Z" fill="#e7ffaa" stroke="none" stroke-width="2.5"/><path d="M207 181 l3.2 5 -3.2 5 -3.2 -5Z" fill="#e7ffaa" stroke="none" stroke-width="2.5"/><g id="body"><path d="M15 181 37 149 53 110 87 77 138 66 181 90 203 111 224 110 243 132 230 160 207 165 192 208 154 214 145 192 92 190 77 215 41 211 54 184Z" fill="#233832" stroke="#18162b" stroke-width="4.2"/><path d="M15 181 37 149 53 110 87 77 138 66 181 90 203 111 224 110 243 132 230 160 207 165 192 208 154 214 145 192 92 190 77 215 41 211 54 184Z" fill="none" stroke="#abc98a" stroke-width="2.7"/><path d="M42 157 61 115 93 83 134 75 167 90 185 119 168 155 128 171 75 167Z M57 161 81 134 110 139 128 168 93 185 65 177Z M161 156 193 128 222 119 234 133 223 149 199 152 182 176Z M151 189 177 173 188 190 177 205 158 206Z" fill="url(#metal)" stroke="#18162b" stroke-width="4.2"/><g id="eyes"><path d="M200 135 224 129 215 138Z M72 110 92 101 104 104 86 114Z M120 151 133 141 143 146 130 154Z" fill="#e7ffaa" stroke="none" stroke-width="2.5"/></g></g></g></g>
+</svg>

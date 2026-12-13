@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">沙丘巨蟲</title>
+  <defs>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="82%" y2="100%">
+      <stop offset="0" stop-color="#ffd19a"/><stop offset=".38" stop-color="#a9573a"/><stop offset="1" stop-color="#481f32"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop offset="0" stop-color="#a9573a" stop-opacity=".24"/><stop offset="1" stop-color="#a9573a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="128" cy="128" r="124" fill="url(#aura)"/>
+  <ellipse cx="128" cy="214" rx="88" ry="10" fill="#100e20" opacity=".56"/><g transform="translate(204 71) scale(0.67)"><path d="M-22-7l10-14h24L22-7v14L12 21h-24L-22 7Zm22-4-10 11 10 11 10-11Z" fill="#ffd9ac" stroke="#18162b" stroke-width="2.2" fill-rule="evenodd"/></g>
+  <g transform="translate(3 4) scale(.98)"><g stroke-linejoin="round" stroke-linecap="round"><path d="M24 70 l2.56 4 -2.56 4 -2.56 -4Z" fill="#ff9d55" stroke="none" stroke-width="2.5"/><path d="M232 184 l3.2 5 -3.2 5 -3.2 -5Z" fill="#ff9d55" stroke="none" stroke-width="2.5"/><g id="body"><path d="M16 185 37 151 71 144 98 122 117 85 149 58 184 62 216 83 231 111 212 139 177 150 153 174 114 191 66 204 35 201Z" fill="#481f32" stroke="#18162b" stroke-width="4.2"/><path d="M16 185 37 151 71 144 98 122 117 85 149 58 184 62 216 83 231 111 212 139 177 150 153 174 114 191 66 204 35 201Z" fill="none" stroke="#ffd19a" stroke-width="2.7"/><path d="M34 180 51 157 77 152 87 184 64 196Z M83 150 104 132 117 160 108 181 93 183Z M112 127 126 96 149 87 155 113 146 151 123 162Z M151 65 182 70 211 87 222 109 207 126 176 127 153 111 163 89Z" fill="url(#metal)" stroke="#18162b" stroke-width="4.2"/><path d="M49 152 44 132 67 145Z M88 135 85 111 105 127Z M118 100 123 76 140 84Z" fill="none" stroke="#ffd19a" stroke-width="2.7"/><g id="eyes"><path d="M174 91 206 98 194 105Z M186 123 213 120 208 134 202 129 195 137Z" fill="#ff9d55" stroke="none" stroke-width="2.5"/></g></g></g></g>
+</svg>

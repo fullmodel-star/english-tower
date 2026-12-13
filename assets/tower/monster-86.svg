@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">虛空巨蟲</title>
+  <defs>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="82%" y2="100%">
+      <stop offset="0" stop-color="#e1c7ff"/><stop offset=".38" stop-color="#9070ba"/><stop offset="1" stop-color="#442c5b"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop offset="0" stop-color="#7254a2" stop-opacity=".24"/><stop offset="1" stop-color="#7254a2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="128" cy="128" r="124" fill="url(#aura)"/>
+  <ellipse cx="128" cy="219" rx="82" ry="10" fill="#100e20" opacity=".56"/><path d="M34 175a95 95 0 0 1 45-99m112 101a74 74 0 0 0 22-78" fill="none" stroke="#9070ba" stroke-width="3"/><g transform="translate(204 177) scale(0.67)"><path d="M0-23q21 1 22 24v20l-12-8-10 9-10-9-12 8V1Q-21-22 0-23Z" fill="#e6d1ff" stroke="#18162b" stroke-width="2.2" fill-rule="evenodd"/></g>
+  <g transform="translate(3 4) scale(.98)"><g stroke-linejoin="round" stroke-linecap="round"><path d="M34 68 l2.56 4 -2.56 4 -2.56 -4Z" fill="#f3d9ff" stroke="none" stroke-width="2.5"/><path d="M222 185 l3.2 5 -3.2 5 -3.2 -5Z" fill="#f3d9ff" stroke="none" stroke-width="2.5"/><g id="body"><path d="M16 185 37 151 71 144 98 122 117 85 149 58 184 62 216 83 231 111 212 139 177 150 153 174 114 191 66 204 35 201Z" fill="#302149" stroke="#18162b" stroke-width="4.2"/><path d="M16 185 37 151 71 144 98 122 117 85 149 58 184 62 216 83 231 111 212 139 177 150 153 174 114 191 66 204 35 201Z" fill="none" stroke="#cfadff" stroke-width="2.7"/><path d="M34 180 51 157 77 152 87 184 64 196Z M83 150 104 132 117 160 108 181 93 183Z M112 127 126 96 149 87 155 113 146 151 123 162Z M151 65 182 70 211 87 222 109 207 126 176 127 153 111 163 89Z" fill="url(#metal)" stroke="#18162b" stroke-width="4.2"/><path d="M49 152 44 132 67 145Z M88 135 85 111 105 127Z M118 100 123 76 140 84Z" fill="none" stroke="#cfadff" stroke-width="2.7"/><g id="eyes"><path d="M174 91 206 98 194 105Z M186 123 213 120 208 134 202 129 195 137Z" fill="#f3d9ff" stroke="none" stroke-width="2.5"/></g></g></g></g>
+</svg>

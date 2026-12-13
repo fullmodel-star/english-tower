@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">虛空魔導書</title>
+  <defs>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="82%" y2="100%">
+      <stop offset="0" stop-color="#d0e0eb"/><stop offset=".38" stop-color="#5d7b97"/><stop offset="1" stop-color="#303a53"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop offset="0" stop-color="#5d7b97" stop-opacity=".37"/><stop offset="1" stop-color="#5d7b97" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="128" cy="128" r="124" fill="url(#aura)"/>
+  <path d="M53 86a86 86 0 0 1 30-30m90 144a86 86 0 0 0 30-30" fill="none" stroke="#c3f0ec" stroke-width="5"/>
+  <g transform="translate(6 6) scale(.95)"><g opacity=".30"><path d="M99 66 111 51l17-4 18 4 11 15-8 19-21 20-21-20Z" fill="#c3f0ec" /></g><g stroke-linejoin="round" stroke-linecap="round"><g id="tome"><path d="M24 57 71 38 128 59 185 38 232 57 221 188 172 177 128 206 84 177 35 188Z" fill="url(#metal)" stroke="#18162b" stroke-width="4.2"/><path d="M40 67 71 52 122 71 122 187 84 162 48 172Z M216 67 185 52 134 71 134 187 172 162 208 172Z" fill="#303a53" stroke="#18162b" stroke-width="4.2"/><path d="M60 84 104 98 M60 102 104 117 M63 122 102 135 M196 84 152 98 M196 102 152 117 M193 122 154 135" fill="none" stroke="#c6dae7" stroke-width="2.7"/><path d="M128 55 l7.68 12 -7.68 12 -7.68 -12Z" fill="#b4ffef" stroke="none" stroke-width="2.5"/></g></g></g>
+  <path d="M128 214l4.69 7-4.69 7-4.69-7Z" fill="#bffaf0" stroke="none"/>
+</svg>
