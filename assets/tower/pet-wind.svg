@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">風鷹</title>
+  <defs>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="82%" y2="100%">
+      <stop offset="0" stop-color="#d4f1c5"/><stop offset=".38" stop-color="#779b82"/><stop offset="1" stop-color="#314d55"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop offset="0" stop-color="#437d71" stop-opacity=".29"/><stop offset="1" stop-color="#437d71" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="128" cy="128" r="124" fill="url(#aura)"/>
+  <ellipse cx="128" cy="137" rx="96" ry="88" fill="#314d55" opacity=".42"/><g transform="translate(203 69) scale(0.73)"><path d="M-24-7q22-19 46-1l-7 7q-17-13-39-6Zm4 11q21-9 35 4l-7 7q-15-12-28-11Z" fill="#d4f1c5" stroke="#18162b" stroke-width="2.2" fill-rule="evenodd"/></g>
+  <g transform="translate(10 12) scale(.92)"><g stroke-linejoin="round" stroke-linecap="round"><path d="M24 66 l2.56 4 -2.56 4 -2.56 -4Z" fill="#edffd2" stroke="none" stroke-width="2.5"/><path d="M232 180 l3.2 5 -3.2 5 -3.2 -5Z" fill="#edffd2" stroke="none" stroke-width="2.5"/><g id="body"><path d="M12 63 58 81 89 105 93 67 113 83 128 62 145 83 166 66 170 103 199 80 244 60 226 113 234 141 205 132 218 172 181 159 179 203 152 196 128 231 104 197 77 204 75 157 38 175 51 132 22 144 30 111Z" fill="#183c3a" stroke="#18162b" stroke-width="4.2"/><path d="M12 63 58 81 89 105 93 67 113 83 128 62 145 83 166 66 170 103 199 80 244 60 226 113 234 141 205 132 218 172 181 159 179 203 152 196 128 231 104 197 77 204 75 157 38 175 51 132 22 144 30 111Z" fill="none" stroke="#8ed9bc" stroke-width="2.7"/><path d="M20 72 66 99 93 128 78 149 56 137 63 120 39 117Z M236 72 190 99 163 128 178 149 200 137 193 120 217 117Z M96 87 117 104 128 82 139 105 160 87 167 120 153 153 128 177 103 153 89 120Z M101 158 128 182 156 158 155 189 128 217 102 190Z" fill="url(#metal)" stroke="#18162b" stroke-width="4.2"/><g id="eyes"><path d="M101 119 122 128 111 133Z M154 119 135 128 145 133Z M128 133 139 145 128 158 118 145Z" fill="#edffd2" stroke="none" stroke-width="2.5"/></g></g></g></g>
+</svg>

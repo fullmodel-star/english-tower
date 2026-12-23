@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">竹葉毛蟲</title>
+  <defs>
+    <linearGradient id="leaf" x1="0%" y1="0%" x2="8%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#cce995"/><stop offset=".45" stop-color="#83ac64"/><stop offset="1" stop-color="#385e4b"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="0%" y1="0%" x2="8%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#eadb93"/><stop offset=".45" stop-color="#b4d484"/><stop offset="1" stop-color="#54835f"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="127" cy="206" rx="103" ry="13" fill="#10201d" opacity=".59"/>
+  <g stroke="#172c30" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M126 198Q63 144 15 181q38 33 111 17Zm-10 3q74-1 120-22-20 41-93 36Z" fill="#4c7158"/>
+    <path d="M92 158Q58 119 24 131q15 28 64 41Zm79-61q17-51 58-56-6 36-37 55Z" fill="url(#leaf)"/>
+    <path d="M129 131Q99 76 66 83q4 37 46 60Z" fill="url(#leaf)"/>
+    <path d="m65 175-8 20M99 175l-6 23m42-27-6 23m40-35-6 24" fill="none" stroke-width="9"/>
+    <path d="M38 172q2-23 24-23 18 0 22 20-4 19-26 18-16-1-20-15Z" fill="#628e66"/>
+    <path d="M63 166q-2-30 29-35 27-5 35 26 0 24-27 30-26 6-37-21Z" fill="url(#leaf)"/>
+    <path d="M102 149q-4-31 23-38 31-7 43 21 10 24-18 45-33 13-48-28Z" fill="url(#shell)"/>
+    <path d="M141 111q-2-25 24-31 34-3 42 29 8 35-19 53-31 12-46-15-8-15-1-36Z" fill="url(#shell)"/>
+    <path d="M164 91q-5-21-20-35 21-7 38 17 15-21 40-25-2 30-31 48Z" fill="url(#leaf)"/>
+    <path d="M153 119q7-10 16-1m16-1q8-12 17-4" fill="none"/>
+  </g>
+  <path d="M159 137q9 10 21 0" fill="none" stroke="#263c3b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M150 128h6m40-1h6" stroke="#edd095" stroke-width="4" stroke-linecap="round"/>
+  <path d="m83 147 10-5m27-16 8-3m-1 59-6 10m77 3 18-8m-38-105 29-21" fill="none" stroke="#daf3a2" stroke-width="3" stroke-linecap="round" opacity=".78"/>
+</svg>
